@@ -62,16 +62,67 @@
 @keyframes hero-enter {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateX(-28px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateX(0);
   }
 }
 
 .animate-hero-enter {
-  animation: hero-enter 320ms cubic-bezier(0.2, 0, 0, 1) both;
+  animation: hero-enter 450ms 80ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes hero-bg-enter {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-hero-bg {
+  animation: hero-bg-enter 500ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes splash-bar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-splash-bar {
+  animation: splash-bar 1100ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Sideways color wipe for home page buttons */
+.btn-wipe {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-wipe::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--wipe-color, #104d59);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 500ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.btn-wipe:hover::before,
+.btn-wipe:focus-visible::before {
+  transform: scaleX(1);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -79,7 +130,12 @@
   #mobile-nav-menu::backdrop {
     transition: none;
   }
-  .animate-hero-enter {
+  .animate-hero-enter,
+  .animate-hero-bg,
+  .animate-splash-bar {
     animation: none;
+  }
+  .btn-wipe::before {
+    transition: none;
   }
 }

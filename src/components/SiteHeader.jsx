@@ -29,31 +29,31 @@ export function SiteHeader() {
     <header
       className={`sticky top-0 z-40 border-b transition-[background-color,border-color,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] ${
         scrolled
-          ? "bg-light-surface/90 backdrop-blur-md border-light-on-surface/10 shadow-[0_2px_12px_rgba(27,27,33,0.06)]"
-          : "bg-light-surface border-light-outline-variant"
+          ? "bg-white/95 backdrop-blur-md border-light-on-surface/10 shadow-[0_1px_8px_rgba(27,27,33,0.08)]"
+          : "bg-white border-light-on-surface/10"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
         <Link
           href="/"
-          className="group flex items-center gap-gutter-md shrink-0 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
+          className="flex items-center gap-3 shrink-0 rounded-lg py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
         >
           <img
             src="/images/kcf_logo.png"
             alt="Kokan Cultural Foundation Logo"
-            className="h-11 w-auto object-contain transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:scale-[1.03]"
+            className="h-9 w-auto object-contain"
           />
           <div className="flex flex-col">
-            <span className="font-headline text-title-md font-semibold text-light-primary leading-tight">
+            <span className="font-headline text-title-md font-semibold text-light-primary leading-none">
               Kokan Cultural Foundation
             </span>
-            <span className="font-body text-body-sm text-light-on-surface-variant leading-tight">
-              International Kokan Festival 2026
+            <span className="font-body text-[12px] text-light-on-surface-variant leading-tight mt-0.5">
+              25–27 Dec 2026 · Mumbai
             </span>
           </div>
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-gutter-lg">
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1">
           {NAV_ITEMS.map((item) => {
             const isActive = pathname === item.href;
             return (
@@ -61,10 +61,10 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
-                className={`relative py-2 font-label text-label-lg font-medium transition-colors duration-150 ease-[cubic-bezier(0.2,0,0,1)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-[2px] after:rounded-full after:bg-light-tertiary after:origin-left after:scale-x-0 after:transition-transform after:duration-200 after:ease-[cubic-bezier(0.2,0,0,1)] hover:after:scale-x-100 ${
+                className={`px-3 py-1.5 rounded-lg font-label text-label-md font-medium transition-[background-color,color] duration-150 ease-[cubic-bezier(0.2,0,0,1)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${
                   isActive
-                    ? "text-light-primary font-semibold"
-                    : "text-light-on-surface-variant hover:text-light-primary"
+                    ? "bg-light-primary-container/80 text-light-primary font-semibold"
+                    : "text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low"
                 }`}
               >
                 {item.label}
@@ -73,14 +73,15 @@ export function SiteHeader() {
           })}
         </nav>
 
-        <div className="flex items-center gap-gutter-sm shrink-0">
+        <div className="flex items-center gap-2 shrink-0">
           <Link
             href={partnerHref}
-            className="group hidden sm:inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg font-medium transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-secondary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+            style={{ "--wipe-color": "#104D59" }}
+            className="btn-wipe group hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md font-medium transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:-translate-y-0.5 hover:shadow-[0_6px_16px_rgba(47,49,146,0.2)] active:translate-y-0 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
           >
             <span>Become a partner</span>
             <span
-              className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
+              className="material-symbols-outlined text-[16px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1"
               aria-hidden="true"
             >
               arrow_forward
@@ -93,7 +94,7 @@ export function SiteHeader() {
             popoverTargetAction="toggle"
             aria-controls="mobile-nav-menu"
             aria-label="Open navigation menu"
-            className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-light-on-surface/10 text-light-primary transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-surface-container-low active:scale-[0.96] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
+            className="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-light-on-surface/10 text-light-primary transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-surface-container-low active:scale-[0.96] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
           >
             <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
               menu
@@ -103,7 +104,7 @@ export function SiteHeader() {
           <div
             id="mobile-nav-menu"
             popover="auto"
-            className="m-0 ml-auto mt-20 mr-4 w-72 rounded-xl bg-light-surface border border-light-on-surface/10 shadow-[0_12px_32px_rgba(27,27,33,0.12)] p-gutter-md"
+            className="m-0 ml-auto mt-16 mr-4 w-72 rounded-xl bg-light-surface border border-light-on-surface/10 shadow-[0_12px_32px_rgba(27,27,33,0.12)] p-gutter-md"
           >
             <div className="flex items-center justify-between pb-gutter-sm mb-gutter-sm border-b border-light-on-surface/10">
               <span className="font-headline text-title-md font-semibold text-light-primary">
@@ -129,9 +130,9 @@ export function SiteHeader() {
                     key={item.href}
                     href={item.href}
                     aria-current={isActive ? "page" : undefined}
-                    className={`flex items-center justify-between px-3 py-2.5 rounded-lg font-label text-label-lg transition-colors duration-150 ${
+                    className={`flex items-center justify-between px-3 py-2 rounded-lg font-label text-label-md transition-colors duration-150 ${
                       isActive
-                        ? "bg-light-primary-container text-light-primary font-semibold"
+                        ? "bg-light-primary-container/80 text-light-primary font-semibold"
                         : "text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low"
                     }`}
                   >
@@ -144,7 +145,7 @@ export function SiteHeader() {
               })}
               <Link
                 href={partnerHref}
-                className="mt-gutter-sm inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-150 hover:bg-light-secondary"
+                className="mt-gutter-sm inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md font-medium transition-colors duration-150 hover:bg-light-secondary"
               >
                 <span>Become a partner</span>
                 <span className="material-symbols-outlined text-[16px]" aria-hidden="true">

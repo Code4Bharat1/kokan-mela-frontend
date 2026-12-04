@@ -1,6 +1,7 @@
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SplashScreen } from "@/components/SplashScreen";
 
 export const metadata = {
   title: "International Kokan Festival 2026 — Kokan Cultural Foundation",
@@ -25,6 +26,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="bg-light-surface text-light-on-surface font-body antialiased">
+        <SplashScreen />
         <div className="min-h-screen flex flex-col">
           <SiteHeader />
           <main className="flex-1">{children}</main>
