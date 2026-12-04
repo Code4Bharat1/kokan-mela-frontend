@@ -59,8 +59,10 @@ const config = {
         "page-margin": "24px",
       },
       fontFamily: {
-        display: ['"Cormorant"', "sans-serif"],
-        headline: ['"Cormorant"', "sans-serif"],
+        display: ['"Cormorant"', "serif"],
+        headline: ['"Cormorant"', "serif"],
+        "editorial-serif": ['"Playfair Display"', '"Cormorant"', "serif"],
+        "editorial-sans": ['"Plus Jakarta Sans"', '"Lato"', "sans-serif"],
         title: ['"Lato"', "sans-serif"],
         body: ['"Lato"', "sans-serif"],
         label: ['"Lato"', "sans-serif"],
