@@ -52,8 +52,20 @@ export function HeroAnimated({ bgChildren, contentChildren }) {
       </div>
 
       {/* Organic Coastal Wave Transition */}
-      <svg viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" className="relative block w-full h-14">
-        <path d="M0,40 C260,76 520,4 780,38 C1040,72 1260,18 1440,40 L1440,72 L0,72 Z" className="fill-light-surface"></path>
+      <svg
+        viewBox="0 0 1440 120"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+        className="relative block w-full h-24 sm:h-28"
+      >
+        <path
+          d="M0,48 C160,12 320,84 480,48 C640,12 800,84 960,48 C1120,12 1280,84 1440,48 L1440,120 L0,120 Z"
+          className="fill-gray-200/85"
+        />
+        <path
+          d="M0,66 C160,30 320,102 480,66 C640,30 800,102 960,66 C1120,30 1280,102 1440,66 L1440,120 L0,120 Z"
+          className="fill-light-surface"
+        />
       </svg>
     </section>
   );

@@ -8,6 +8,8 @@ export const metadata = {
   description:
     "25–27 December 2026 • Saboo Siddik College Ground, Byculla, Mumbai. Heritage · Community · Opportunity.",
   icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
     apple: "/apple-icon.png",
   },
 };
