@@ -1,19 +1,17 @@
-import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "International Kokan Festival 2026 — Kokan Cultural Foundation",
   description:
     "25–27 December 2026 • Saboo Siddik College Ground, Byculla, Mumbai. Heritage · Community · Opportunity.",
+  icons: {
+    apple: "/apple-icon.png",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }) {
   return (
     <html lang="en" className="scroll-smooth">
       <head>

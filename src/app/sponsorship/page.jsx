@@ -3,11 +3,11 @@
 import { useRef, useState } from "react";
 
 export default function SponsorshipPage() {
-  const dialogRef = useRef<HTMLDialogElement>(null);
+  const dialogRef = useRef(null);
   const [selectedTier, setSelectedTier] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  function openEnquiryModal(tierName: string) {
+  function openEnquiryModal(tierName) {
     setSelectedTier(tierName);
     setSubmitted(false);
     dialogRef.current?.showModal();

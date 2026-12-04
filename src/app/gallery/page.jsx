@@ -2,21 +2,7 @@
 
 import { useRef, useState } from "react";
 
-type Category = "all" | "inauguration" | "stage" | "stalls" | "youth";
-
-interface CuratedPhoto {
-  id: string;
-  category: Exclude<Category, "all">;
-  caption: string;
-  src: string;
-  alt: string;
-  title: string;
-  subtitle?: string;
-  spanClass?: string;
-  imgClass?: string;
-}
-
-const CURATED_PHOTOS: CuratedPhoto[] = [
+const CURATED_PHOTOS = [
   {
     id: "stage-confetti",
     category: "stage",
@@ -112,7 +98,7 @@ const CURATED_PHOTOS: CuratedPhoto[] = [
   },
 ];
 
-const CATEGORIES: { id: Category; label: string }[] = [
+const CATEGORIES = [
   { id: "all", label: "All Moments" },
   { id: "inauguration", label: "Inauguration" },
   { id: "stage", label: "Stage & Awards" },
@@ -132,14 +118,14 @@ const ARCHIVE_PHOTOS = Array.from({ length: 49 }, (_, i) => {
 });
 
 export default function GalleryPage() {
-  const [filter, setFilter] = useState<Category>("all");
-  const [lightbox, setLightbox] = useState<{ src: string; alt: string; caption: string } | null>(null);
-  const dialogRef = useRef<HTMLDialogElement>(null);
+  const [filter, setFilter] = useState("all");
+  const [lightbox, setLightbox] = useState(null);
+  const dialogRef = useRef(null);
 
   const visiblePhotos =
     filter === "all" ? CURATED_PHOTOS : CURATED_PHOTOS.filter((p) => p.category === filter);
 
-  function openLightbox(src: string, alt: string, caption: string) {
+  function openLightbox(src, alt, caption) {
     setLightbox({ src, alt, caption });
     dialogRef.current?.showModal();
   }

@@ -17,3 +17,69 @@
   vertical-align: middle;
 }
 
+/* Unslop popover entry/exit motion for mobile navigation */
+#mobile-nav-menu {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 180ms cubic-bezier(0.2, 0, 0, 1),
+    transform 180ms cubic-bezier(0.2, 0, 0, 1),
+    display 180ms allow-discrete,
+    overlay 180ms allow-discrete;
+}
+
+#mobile-nav-menu:popover-open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@starting-style {
+  #mobile-nav-menu:popover-open {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+#mobile-nav-menu::backdrop {
+  background-color: rgba(6, 0, 108, 0.16);
+  opacity: 0;
+  transition:
+    opacity 180ms cubic-bezier(0.2, 0, 0, 1),
+    display 180ms allow-discrete,
+    overlay 180ms allow-discrete;
+}
+
+#mobile-nav-menu:popover-open::backdrop {
+  opacity: 1;
+}
+
+@starting-style {
+  #mobile-nav-menu:popover-open::backdrop {
+    opacity: 0;
+  }
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-enter {
+  animation: hero-enter 320ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mobile-nav-menu,
+  #mobile-nav-menu::backdrop {
+    transition: none;
+  }
+  .animate-hero-enter {
+    animation: none;
+  }
+}

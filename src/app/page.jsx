@@ -4,57 +4,66 @@ export default function HomePage() {
       {/* HERO SECTION */}
       <section className="relative bg-light-surface overflow-hidden">
         <div className="absolute inset-0">
-          <img fetchPriority="high" src="/images/hero_konkan_villas_sunrise.jpg" alt="Konkan coastal houses, coconut palms, and sea at sunrise" className="w-full h-full object-cover" />
+          <img
+            fetchPriority="high"
+            src="/images/hero_konkan_villas_sunrise.jpg"
+            alt="Konkan coastal houses, coconut palms, and sea at sunrise"
+            className="w-full h-full object-cover object-center"
+          />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-gutter-xl pt-section-lg pb-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-          <div className="lg:col-span-8 flex flex-col gap-gutter-md">
-            <div className="flex flex-wrap items-center gap-gutter-sm">
-              <span className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-md uppercase">
-                <span>Kokan Cultural Foundation Presents</span>
-              </span>
-              <span className="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-primary text-light-on-primary-container font-label text-label-md">
-                <span className="material-symbols-outlined text-body-md" aria-hidden="true">calendar_month</span>
+        <div className="relative max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pt-14 pb-20 lg:pt-24 lg:pb-28">
+          <div className="max-w-2xl flex flex-col gap-gutter-md animate-hero-enter">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-label text-label-lg text-light-secondary">
+              <span className="font-semibold text-light-primary">Kokan Cultural Foundation</span>
+              <span className="text-light-on-surface/30" aria-hidden="true">·</span>
+              <span className="inline-flex items-center gap-1.5 tabular-nums">
+                <span className="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">
+                  calendar_month
+                </span>
                 <span>25–27 December 2026</span>
               </span>
             </div>
 
-            <h1 data-design-text-token="display-xl" className="font-display text-display-xl text-light-on-primary-container text-balance">
+            <h1 className="font-display text-display-xl-mobile sm:text-display-xl font-semibold text-light-on-primary-container text-balance">
               International Kokan Festival 2026
             </h1>
 
-            <div className="w-28 h-0.5 bg-light-tertiary"></div>
-
-            <p data-design-text-token="headline-md" className="font-headline italic text-headline-md text-light-on-primary-container max-w-2xl text-pretty">
-              Celebrating our heritage • Connecting our people • Creating our future.
+            <p className="font-body text-body-lg sm:text-headline-sm font-normal text-light-on-surface-variant max-w-xl text-pretty leading-relaxed">
+              Celebrating our heritage, connecting our people, and creating pathways for the future
             </p>
 
-            <div className="flex items-center gap-gutter-sm text-light-on-primary-container">
-              <span className="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">location_on</span>
-              <span data-design-text-token="body-lg" className="font-body text-body-lg">Saboo Siddik College Ground, Byculla, Mumbai</span>
+            <div className="flex items-center gap-2 text-light-on-surface-variant">
+              <span className="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">
+                location_on
+              </span>
+              <span className="font-body text-body-md font-medium text-light-on-surface">
+                Saboo Siddik College Ground, Byculla, Mumbai
+              </span>
             </div>
 
             <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-              <a href="/programmes" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
-                <span data-design-text-token="label-lg">Explore the Festival</span>
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <a
+                href="/programmes"
+                className="group inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg font-medium transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-secondary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+              >
+                <span>Explore the festival</span>
+                <span
+                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
+                  aria-hidden="true"
+                >
+                  arrow_forward
+                </span>
               </a>
-              <a href="/sponsorship" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full border border-light-primary text-light-on-primary-container font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">handshake</span>
-                <span data-design-text-token="label-lg">Become a Partner</span>
+              <a
+                href="/sponsorship"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-light-on-surface/20 bg-white/85 backdrop-blur-sm text-light-primary font-label text-label-lg font-medium transition-[background-color,border-color,transform] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-white hover:border-light-primary/40 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+              >
+                <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                  handshake
+                </span>
+                <span>Become a partner</span>
               </a>
-            </div>
-          </div>
-
-          <div className="lg:col-span-4 flex flex-col items-center lg:items-end">
-            <div className="bg-light-surface/90 rounded-xl p-gutter-lg shadow-lg max-w-xs w-full flex flex-col items-center text-center gap-gutter-sm">
-              <img loading="lazy" src="/images/kcf_logo.png" alt="Kokan Cultural Foundation Emblem" className="h-24 w-auto object-contain" />
-              <p data-design-text-token="title-md" className="font-headline text-title-md text-light-on-primary-container leading-tight">
-                Kokan Cultural Foundation
-              </p>
-              <div className="w-40 h-px bg-light-tertiary my-gutter-xs"></div>
-              <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-on-primary-container">Three-Day Cultural Gathering</span>
-              <p data-design-text-token="body-md" className="font-headline italic text-body-md text-light-on-surface-variant">Heritage · Community · Opportunity</p>
             </div>
           </div>
         </div>
