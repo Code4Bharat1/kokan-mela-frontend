@@ -43,14 +43,9 @@ export function SiteHeader() {
             alt="Kokan Cultural Foundation Logo"
             className="h-9 w-auto object-contain"
           />
-          <div className="flex flex-col">
-            <span className="font-headline text-title-md font-semibold text-light-primary leading-none">
-              Kokan Cultural Foundation
-            </span>
-            <span className="font-body text-[12px] text-light-on-surface-variant leading-tight mt-0.5">
-              25–27 Dec 2026 · Mumbai
-            </span>
-          </div>
+          <span className="font-headline text-title-md font-semibold text-light-primary leading-none">
+            Kokan Cultural Foundation
+          </span>
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1">

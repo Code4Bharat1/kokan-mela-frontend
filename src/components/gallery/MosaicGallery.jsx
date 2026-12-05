@@ -33,14 +33,14 @@ function MosaicFigure({
         </div>
 
         <figcaption className="mt-8 flex flex-col gap-1.5">
-          <span className="font-editorial-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan transition-colors duration-200 group-hover:text-navy-blue">
+          <span className="font-body text-[11px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan transition-colors duration-200 group-hover:text-navy-blue">
             {photo.context}
           </span>
           <span
             className={
               titleSize === "large"
-                ? "font-editorial-serif font-medium text-[24px] lg:text-[28px] leading-[1.2] text-navy-blue"
-                : "font-editorial-serif font-medium text-[20px] lg:text-[22px] leading-[1.25] text-navy-blue"
+                ? "font-display font-medium text-[24px] lg:text-[28px] leading-[1.2] text-navy-blue"
+                : "font-display font-medium text-[20px] lg:text-[22px] leading-[1.25] text-navy-blue"
             }
           >
             {photo.title}
@@ -65,25 +65,17 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
       className="bg-white py-12 md:py-16 lg:py-20"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        {/* Section Heading with oversized 2020 typographic watermark */}
-        <div className="relative grid grid-cols-12 gap-6 mb-12 lg:mb-16">
-          <span
-            aria-hidden="true"
-            className="font-editorial-serif font-bold text-[120px] sm:text-[170px] lg:text-[220px] leading-none text-navy-blue/[0.08] select-none pointer-events-none absolute -top-8 lg:-top-14 left-0"
-          >
-            2020
+        {/* Section Heading */}
+        <div className="mb-12 lg:mb-16 max-w-3xl flex flex-col gap-3">
+          <span className="font-body text-[12px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan">
+            Curated Editorial Selection
           </span>
-          <div className="relative z-10 col-span-12 lg:col-span-8 flex flex-col gap-3">
-            <span className="font-editorial-sans text-[12px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan">
-              Curated Editorial Selection
-            </span>
-            <h2
-              id="mosaic-heading"
-              className="font-editorial-serif font-medium text-[36px] md:text-[48px] lg:text-[56px] leading-[1.08] tracking-[-0.015em] text-navy-blue text-balance"
-            >
-              Signature Moments of Kokan Mela 2020
-            </h2>
-          </div>
+          <h2
+            id="mosaic-heading"
+            className="font-display font-medium text-[36px] md:text-[48px] lg:text-[56px] leading-[1.08] tracking-[-0.015em] text-navy-blue text-balance"
+          >
+            Signature Moments of Kokan Mela 2020
+          </h2>
         </div>
 
         {/* Row 1: 7-col dominant frame + 5-col stacked pair */}

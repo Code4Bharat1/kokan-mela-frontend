@@ -100,24 +100,24 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
           <div className="col-span-12 lg:col-span-7 flex flex-col gap-3">
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-coastal-cyan" aria-hidden="true" />
-              <span className="font-editorial-sans text-[12px] font-semibold uppercase tracking-[0.18em] text-deep-teal">
+              <span className="font-body text-[12px] font-semibold uppercase tracking-[0.18em] text-deep-teal">
                 Complete Photographic Record
               </span>
             </div>
             <h2
               id="archive-heading"
-              className="font-editorial-serif font-semibold text-[40px] md:text-[54px] lg:text-[64px] leading-[1.04] tracking-[-0.02em] text-navy-blue text-balance"
+              className="font-display font-semibold text-[40px] md:text-[54px] lg:text-[64px] leading-[1.04] tracking-[-0.02em] text-navy-blue text-balance"
             >
               The 2020{" "}
-              <span className="italic font-normal text-deep-teal">Collection</span>
+              <span className="font-semibold text-deep-teal">Collection</span>
             </h2>
           </div>
 
           <div className="col-span-12 lg:col-span-5 flex flex-col gap-2 lg:items-end lg:text-right">
-            <p className="font-editorial-sans text-[15px] leading-[1.6] text-navy-blue/70 max-w-[40ch]">
+            <p className="font-body text-[15px] leading-[1.6] text-navy-blue/70 max-w-[40ch]">
               Every frame from Saboo Siddik College Ground — filter by chapter or select any photograph to inspect full-screen.
             </p>
-            <p className="font-editorial-sans text-[12px] font-semibold uppercase tracking-[0.14em] text-coastal-cyan tabular-nums">
+            <p className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-coastal-cyan tabular-nums">
               Showing {visiblePhotos.length} of {filteredPhotos.length} frames
             </p>
           </div>
@@ -143,8 +143,8 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
                   onClick={() => handleSelectCategory(category.id)}
                   className={
                     isSelected
-                      ? "shrink-0 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-[4px] bg-navy-blue text-white font-editorial-sans text-[13px] font-semibold tracking-[0.02em] border-b-2 border-coastal-cyan transition-all duration-150"
-                      : "shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-[4px] bg-soft-background text-navy-blue/80 font-editorial-sans text-[13px] font-medium tracking-[0.02em] hover:bg-light-primary-container/60 hover:text-navy-blue transition-all duration-150"
+                      ? "shrink-0 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-[4px] bg-navy-blue text-white font-body text-[13px] font-semibold tracking-[0.02em] border-b-2 border-coastal-cyan transition-all duration-150"
+                      : "shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-[4px] bg-soft-background text-navy-blue/80 font-body text-[13px] font-medium tracking-[0.02em] hover:bg-light-primary-container/60 hover:text-navy-blue transition-all duration-150"
                   }
                 >
                   <span
@@ -203,7 +203,7 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
                     />
                     <span
                       aria-hidden="true"
-                      className="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-[2px] bg-navy-blue/90 text-coastal-cyan font-editorial-sans text-[11px] font-semibold uppercase tracking-[0.12em] opacity-0 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0"
+                      className="absolute bottom-3 right-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-[2px] bg-navy-blue/90 text-coastal-cyan font-body text-[11px] font-semibold uppercase tracking-[0.12em] opacity-0 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0"
                     >
                       View
                     </span>
@@ -233,7 +233,7 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
             <button
               type="button"
               onClick={handleRevealMore}
-              className="inline-flex items-center justify-center gap-2 h-[44px] px-8 rounded-[4px] border border-navy-blue text-navy-blue font-editorial-sans text-[14px] font-semibold tracking-[0.02em] hover:bg-navy-blue hover:text-white transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-blue"
+              className="inline-flex items-center justify-center gap-2 h-[44px] px-8 rounded-[4px] border border-navy-blue text-navy-blue font-body text-[14px] font-semibold tracking-[0.02em] hover:bg-navy-blue hover:text-white transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-blue"
             >
               <span>
                 {visibleCount === INITIAL_BATCH_SIZE && activeCategory === "all"
