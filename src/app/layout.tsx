@@ -18,7 +18,7 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <head>
         <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600;700&family=Lato:wght@400;700&family=Source+Code+Pro:wght@600&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600;700&family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Code+Pro:wght@600&display=swap"
           rel="stylesheet"
         />
         <link
