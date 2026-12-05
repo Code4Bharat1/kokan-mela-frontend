@@ -2,28 +2,14 @@
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
-import {
-  CATEGORY_DEFINITIONS,
-  type ArchiveCategory,
-  type GalleryPhoto,
-} from "@/data/galleryData";
-
-interface ArchiveGalleryProps {
-  photos: GalleryPhoto[];
-  onSelectPhoto: (photos: GalleryPhoto[], index: number) => void;
-}
+import { CATEGORY_DEFINITIONS } from "@/data/galleryData";
 
 const INITIAL_BATCH_SIZE = 12;
 const BATCH_INCREMENT = 12;
 
-function getTileLayout(index: number): {
-  spanClass: string;
-  aspectClass: string;
-  sizes: string;
-} {
+function getTileLayout(index) {
   const pos = index % 12;
 
-  // Row 1 (0,1,2): 6 + 3 + 3 (exact same height: 0.5*10/16 = 0.25*5/4 = 0.3125W)
   if (pos === 0) {
     return {
       spanClass: "col-span-2 md:col-span-2 lg:col-span-6",
@@ -38,8 +24,6 @@ function getTileLayout(index: number): {
       sizes: "(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw",
     };
   }
-
-  // Row 3 (7,8,9): 3 + 6 + 3 (mirrored magazine spread, exact same height)
   if (pos === 8) {
     return {
       spanClass: "col-span-2 md:col-span-2 lg:col-span-6",
@@ -54,8 +38,6 @@ function getTileLayout(index: number): {
       sizes: "(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw",
     };
   }
-
-  // Row 4 (10,11): 6 + 6 wide diptych
   if (pos === 10 || pos === 11) {
     return {
       spanClass: "col-span-1 md:col-span-1 lg:col-span-6",
@@ -64,7 +46,6 @@ function getTileLayout(index: number): {
     };
   }
 
-  // Row 2 (3,4,5,6): 4-up balanced row
   return {
     spanClass: "col-span-1 md:col-span-1 lg:col-span-3",
     aspectClass: "aspect-[4/3]",
@@ -72,12 +53,12 @@ function getTileLayout(index: number): {
   };
 }
 
-export function ArchiveGallery({ photos, onSelectPhoto }: ArchiveGalleryProps) {
-  const [activeCategory, setActiveCategory] = useState<ArchiveCategory>("all");
-  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_BATCH_SIZE);
+export function ArchiveGallery({ photos, onSelectPhoto }) {
+  const [activeCategory, setActiveCategory] = useState("all");
+  const [visibleCount, setVisibleCount] = useState(INITIAL_BATCH_SIZE);
 
   const categoryCounts = useMemo(() => {
-    const counts: Record<ArchiveCategory, number> = {
+    const counts = {
       all: photos.length,
       inauguration: 0,
       stage: 0,
@@ -98,7 +79,7 @@ export function ArchiveGallery({ photos, onSelectPhoto }: ArchiveGalleryProps) {
   const visiblePhotos = filteredPhotos.slice(0, visibleCount);
   const remainingCount = Math.max(0, filteredPhotos.length - visiblePhotos.length);
 
-  function handleSelectCategory(category: ArchiveCategory) {
+  function handleSelectCategory(category) {
     setActiveCategory(category);
     setVisibleCount(INITIAL_BATCH_SIZE);
   }

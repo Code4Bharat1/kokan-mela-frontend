@@ -1,21 +1,4 @@
-export type ArchiveCategory = "all" | "inauguration" | "stage" | "stalls" | "youth";
-
-export interface GalleryPhoto {
-  id: string;
-  src: string;
-  alt: string;
-  category: Exclude<ArchiveCategory, "all">;
-  title?: string;
-  context?: string;
-}
-
-export interface MosaicPhoto extends GalleryPhoto {
-  title: string;
-  context: string;
-  slot: "dominant" | "stack-1" | "stack-2" | "wide" | "row";
-}
-
-export const MOSAIC_PHOTOS: MosaicPhoto[] = [
+export const MOSAIC_PHOTOS = [
   {
     id: "audience-packed",
     src: "/images/mela_audience_packed.jpg",
@@ -90,7 +73,7 @@ export const MOSAIC_PHOTOS: MosaicPhoto[] = [
   },
 ];
 
-export const CATEGORY_DEFINITIONS: { id: ArchiveCategory; label: string }[] = [
+export const CATEGORY_DEFINITIONS = [
   { id: "all", label: "All Moments" },
   { id: "inauguration", label: "Inauguration" },
   { id: "stage", label: "Stage & Awards" },
@@ -105,7 +88,7 @@ export const CATEGORY_DEFINITIONS: { id: ArchiveCategory; label: string }[] = [
  * - Stalls & Exhibits: 13
  * - Youth & Culture: 12
  */
-const ARCHIVE_CATEGORY_MAP: Exclude<ArchiveCategory, "all">[] = [
+const ARCHIVE_CATEGORY_MAP = [
   "inauguration", "inauguration", "inauguration", "inauguration", "inauguration",
   "inauguration", "inauguration", "inauguration", "inauguration", "inauguration",
   "stage", "stage", "stage", "stage", "stage", "stage", "stage",
@@ -116,14 +99,14 @@ const ARCHIVE_CATEGORY_MAP: Exclude<ArchiveCategory, "all">[] = [
   "youth", "youth", "youth", "youth", "youth", "youth",
 ];
 
-const CATEGORY_ALT_CONTEXT: Record<Exclude<ArchiveCategory, "all">, string> = {
+const CATEGORY_ALT_CONTEXT = {
   inauguration: "Kokan Mela 2020 inauguration ceremony photograph",
   stage: "Kokan Mela 2020 main stage and community awards photograph",
   stalls: "Kokan Mela 2020 exhibition stalls and community pavilions photograph",
   youth: "Kokan Mela 2020 youth and cultural showcase photograph",
 };
 
-export const ARCHIVE_PHOTOS: GalleryPhoto[] = Array.from({ length: 49 }, (_, index) => {
+export const ARCHIVE_PHOTOS = Array.from({ length: 49 }, (_, index) => {
   const num = String(index + 1).padStart(2, "0");
   const category = ARCHIVE_CATEGORY_MAP[index];
   return {
