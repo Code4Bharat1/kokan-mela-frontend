@@ -169,6 +169,29 @@ const FILTER_OPTIONS = [
   { id: "ladies", label: "Ladies Leadership", count: 11 },
 ];
 
+const HERO_PILLARS = [
+  {
+    icon: "shield_person",
+    title: "09 Executive Board",
+    subtitle: "Office bearers guiding governance & festival vision",
+  },
+  {
+    icon: "diversity_3",
+    title: "11 Ladies Leadership",
+    subtitle: "Women leaders across banking, aviation, law & civic life",
+  },
+  {
+    icon: "groups",
+    title: "20 Stewards",
+    subtitle: "Serving Kokan heritage, community & opportunity",
+  },
+  {
+    icon: "calendar_month",
+    title: "25–27 Dec 2026",
+    subtitle: "Saboo Siddik College Ground, Byculla, Mumbai",
+  },
+];
+
 export default function LeadershipPage() {
   const [activeWing, setActiveWing] = useState("all");
   const [selectedLeader, setSelectedLeader] = useState(null);
@@ -196,85 +219,174 @@ export default function LeadershipPage() {
   }
 
   return (
-    <div className="font-pro-body">
-      {/* EDITORIAL SPLIT PAGE HEADER */}
-      <section className="bg-gradient-to-r from-[#232578] via-light-primary to-[#153E5C] text-light-on-primary py-16 sm:py-20 border-b border-light-on-primary/15">
-        <div className="max-w-6xl mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div className="lg:col-span-7 flex flex-col gap-5 animate-fade-slide-up">
-            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-pro-display uppercase tracking-[0.16em] text-light-on-primary/70">
-              <Link href="/" className="hover:text-light-tertiary transition-colors">
-                Home
-              </Link>
-              <span aria-hidden="true">/</span>
-              <span className="text-light-tertiary font-bold">Leadership</span>
-            </nav>
+    <div className="bg-[#FAF8FC] font-pro-body">
+      {/* SLANTED DEEP NAVY HERO WITH ARCHITECTURAL GRID & SHOWCASE */}
+      <section className="relative bg-gradient-to-br from-[#0F124A] via-light-primary to-[#104D59] text-white pt-16 pb-28 lg:pt-20 lg:pb-36 overflow-hidden">
+        {/* Subtle Konkan Coastal Diamond Lattice Pattern */}
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.09]"
+        >
+          <defs>
+            <pattern id="hero-coastal-lattice" width="56" height="56" patternUnits="userSpaceOnUse">
+              <path
+                d="M 28 0 L 56 28 L 28 56 L 0 28 Z"
+                fill="none"
+                stroke="#5EC2EB"
+                strokeWidth="0.8"
+              />
+              <circle cx="28" cy="28" r="2" fill="#FFFFFF" fillOpacity="0.6" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#hero-coastal-lattice)" />
+        </svg>
 
-            <h1 className="font-pro-display text-3xl sm:text-5xl font-bold tracking-tight text-light-on-primary text-balance leading-[1.12]">
-              Leadership &amp; Stewardship
+        {/* Diagonal Slanted Bottom Edge */}
+        <svg
+          viewBox="0 0 1440 80"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-0 inset-x-0 w-full h-12 sm:h-16"
+        >
+          <polygon points="0,80 1440,0 1440,80" className="fill-[#FAF8FC]" />
+        </svg>
+
+        <div className="relative max-w-6xl mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          <div className="lg:col-span-7 flex flex-col gap-6 animate-fade-slide-up">
+            <div className="flex items-center gap-3">
+              <span className="w-8 h-0.5 bg-light-tertiary rounded-full" aria-hidden="true" />
+              <span className="font-pro-display text-xs font-bold uppercase tracking-[0.22em] text-light-tertiary">
+                Kokan Cultural Foundation
+              </span>
+            </div>
+
+            <h1 className="font-pro-display font-extrabold text-4xl sm:text-5xl lg:text-[52px] leading-[1.26] tracking-[0.01em] text-white text-balance">
+              Leadership &amp;{" "}
+              <span className="text-light-tertiary">Stewardship</span>
+              <span className="block mt-2 text-2xl sm:text-3xl lg:text-[32px] font-semibold tracking-[0.015em] text-white/90 leading-[1.35]">
+                International Kokan Festival 2026
+              </span>
             </h1>
-            <p className="font-pro-body text-base sm:text-lg text-light-on-primary/85 max-w-xl text-pretty leading-relaxed">
-              Meet the 9-member Kokan Cultural Foundation Team and the 11-member Ladies Leadership
-              Team guiding the International Kokan Festival 2026.
+
+            <p className="font-pro-body text-base sm:text-lg text-white/85 max-w-xl text-pretty leading-[1.8] tracking-[0.015em]">
+              Meet the 9-member Kokan Cultural Foundation Executive Board and the 11-member Ladies
+              Leadership Team uniting heritage, community, and opportunity for generations to come.
             </p>
 
-            {/* Clean Architectural Metrics Strip */}
-            <div className="grid grid-cols-3 gap-6 pt-6 mt-2 border-t border-light-on-primary/15 max-w-md">
-              <div>
-                <p className="font-pro-display text-2xl sm:text-3xl font-bold text-light-on-primary tabular-nums">
-                  09
-                </p>
-                <p className="font-pro-body text-xs text-light-on-primary/70 uppercase tracking-wider mt-1">
-                  Executive Board
-                </p>
-              </div>
-              <div>
-                <p className="font-pro-display text-2xl sm:text-3xl font-bold text-light-on-primary tabular-nums">
-                  11
-                </p>
-                <p className="font-pro-body text-xs text-light-on-primary/70 uppercase tracking-wider mt-1">
-                  Ladies Team
-                </p>
-              </div>
-              <div>
-                <p className="font-pro-display text-2xl sm:text-3xl font-bold text-light-tertiary tabular-nums">
-                  20
-                </p>
-                <p className="font-pro-body text-xs text-light-on-primary/70 uppercase tracking-wider mt-1">
-                  Total Leaders
-                </p>
-              </div>
+            <div className="pt-2 flex flex-wrap items-center gap-4">
+              <a
+                href="#leadership-directory"
+                className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-sm sm:text-base font-bold tracking-wide shadow-lg hover:bg-white hover:text-light-primary hover:-translate-y-0.5 transition-all duration-200"
+              >
+                <span>Meet the Leadership</span>
+                <span className="material-symbols-outlined text-lg" aria-hidden="true">
+                  arrow_forward
+                </span>
+              </a>
+              <a
+                href="#ladies-team"
+                className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full border border-white/30 text-white font-pro-display text-sm sm:text-base font-bold tracking-wide hover:bg-white/10 hover:-translate-y-0.5 transition-all duration-200"
+              >
+                <span>Ladies Wing</span>
+              </a>
             </div>
           </div>
 
-          <div className="lg:col-span-5 animate-fade-slide-up">
-            <figure className="group rounded-2xl overflow-hidden border border-light-on-primary/20 bg-light-on-primary/5 shadow-2xl transition-all duration-300 hover:border-light-tertiary/50">
+          {/* Right Column: Clean Architectural Photo & Glass Stat Pair */}
+          <div className="lg:col-span-5 flex flex-col gap-4 animate-fade-slide-up">
+            <div className="group rounded-2xl overflow-hidden border border-white/20 shadow-[0_24px_54px_-14px_rgba(0,0,0,0.5)] bg-[#141757]">
               <div className="aspect-[16/10] overflow-hidden">
                 <img
+                  fetchPriority="high"
                   src="/images/kcf_press_team.jpg"
                   alt="Kokan Cultural Foundation leadership planning meeting"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
-              <figcaption className="px-5 py-3.5 bg-[#191C5E]/90 border-t border-light-on-primary/15 flex items-center justify-between gap-4">
-                <span className="font-pro-body text-xs text-light-on-primary/85">
-                  Executive Planning &amp; Community Stewardship
+              <div className="px-5 py-3.5 bg-[#0F124A]/90 border-t border-white/15 flex items-center justify-between gap-4">
+                <span className="font-pro-body text-xs tracking-wide text-white/85">
+                  Executive Planning Desk · Mumbai
                 </span>
-                <span className="font-pro-display text-xs font-bold uppercase tracking-wider text-light-tertiary shrink-0">
-                  IKF 2026
+                <span className="font-pro-display text-xs font-bold uppercase tracking-[0.14em] text-light-tertiary shrink-0">
+                  Dec 2026
                 </span>
-              </figcaption>
-            </figure>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-4">
+              <div className="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-5 py-4 flex items-center justify-between">
+                <div>
+                  <p className="font-pro-display text-2xl font-bold text-light-tertiary leading-none tabular-nums">
+                    09
+                  </p>
+                  <p className="font-pro-body text-xs text-white/80 tracking-wide mt-1.5">
+                    Executive Board
+                  </p>
+                </div>
+                <span className="material-symbols-outlined text-2xl text-white/45" aria-hidden="true">
+                  shield_person
+                </span>
+              </div>
+              <div className="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-5 py-4 flex items-center justify-between">
+                <div>
+                  <p className="font-pro-display text-2xl font-bold text-light-tertiary leading-none tabular-nums">
+                    11
+                  </p>
+                  <p className="font-pro-body text-xs text-white/80 tracking-wide mt-1.5">
+                    Ladies Wing
+                  </p>
+                </div>
+                <span className="material-symbols-outlined text-2xl text-white/45" aria-hidden="true">
+                  diversity_3
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* TEAM SWITCHER BAR */}
-      <section className="bg-light-surface border-b border-light-outline-variant py-6">
-        <div className="max-w-6xl mx-auto px-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+      {/* FLOATING WHITE 4-PILLAR CREDENTIAL BAR */}
+      <div className="relative z-20 max-w-6xl mx-auto px-gutter-xl -mt-14">
+        <div className="bg-white rounded-2xl border border-light-outline-variant/80 shadow-[0_20px_50px_-16px_rgba(47,49,146,0.18)] px-6 py-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-light-outline-variant">
+          {HERO_PILLARS.map((pillar) => (
+            <div
+              key={pillar.title}
+              className="flex flex-col items-center text-center px-4 gap-2"
+            >
+              <span
+                className="material-symbols-outlined text-3xl text-light-primary"
+                aria-hidden="true"
+              >
+                {pillar.icon}
+              </span>
+              <h2 className="font-pro-display text-sm font-bold text-light-primary">
+                {pillar.title}
+              </h2>
+              <p className="font-pro-body text-xs text-light-on-surface-variant leading-relaxed max-w-[22ch]">
+                {pillar.subtitle}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* DIRECTORY HEADER & TEAM SWITCHER */}
+      <section id="leadership-directory" className="pt-20 pb-8">
+        <div className="max-w-6xl mx-auto px-gutter-xl flex flex-col items-center text-center gap-8">
+          <div className="max-w-2xl flex flex-col items-center gap-3">
+            <h2 className="font-pro-display font-bold text-3xl sm:text-4xl leading-[1.25] tracking-normal text-light-primary text-balance">
+              Dedicated Leadership Guiding{" "}
+              <span className="text-light-secondary">Heritage &amp; Community</span>
+            </h2>
+            <p className="font-pro-body text-sm sm:text-base text-light-on-surface-variant leading-relaxed">
+              Select a wing below or click any leader to view their full profile.
+            </p>
+          </div>
+
           <div
             role="tablist"
             aria-label="Filter leadership teams"
-            className="grid grid-cols-1 sm:grid-cols-3 gap-4 flex-1 max-w-3xl"
+            className="w-full max-w-3xl grid grid-cols-1 sm:grid-cols-3 gap-4"
           >
             {FILTER_OPTIONS.map((option) => {
               const isActive = activeWing === option.id;
@@ -287,26 +399,24 @@ export default function LeadershipPage() {
                   onClick={() => setActiveWing(option.id)}
                   className={
                     isActive
-                      ? "w-full inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-light-primary text-light-on-primary font-pro-display text-base font-bold tracking-tight shadow-[0_10px_24px_-8px_rgba(47,49,146,0.45)] -translate-y-0.5 transition-all duration-200"
-                      : "w-full inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-pro-display text-base font-bold tracking-tight hover:border-light-primary/50 hover:text-light-primary hover:-translate-y-0.5 hover:shadow-sm transition-all duration-200"
+                      ? "w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-light-primary text-white font-pro-display text-sm sm:text-base font-bold tracking-tight shadow-[0_12px_26px_-8px_rgba(47,49,146,0.45)] -translate-y-0.5 transition-all duration-200"
+                      : "w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full bg-white border border-light-outline-variant text-light-on-surface font-pro-display text-sm sm:text-base font-bold tracking-tight hover:border-light-primary/50 hover:text-light-primary hover:-translate-y-0.5 hover:shadow-sm transition-all duration-200"
                   }
                 >
-                  {isActive && (
-                    <span className="w-2 h-2 rounded-full bg-light-tertiary shrink-0" aria-hidden="true" />
-                  )}
-                  <span>
-                    {option.label} ({option.count})
+                  <span>{option.label}</span>
+                  <span
+                    className={
+                      isActive
+                        ? "px-2.5 py-0.5 rounded-full bg-light-tertiary text-light-on-tertiary text-xs font-bold tabular-nums"
+                        : "px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-secondary text-xs font-bold tabular-nums"
+                    }
+                  >
+                    {option.count}
                   </span>
                 </button>
               );
             })}
           </div>
-
-          <p className="font-pro-body text-sm text-light-on-surface-variant shrink-0">
-            {activeWing === "all" && "Showing all 20 leaders · Click any card for profile"}
-            {activeWing === "executive" && "Showing 9 Foundation leaders · Click any card for profile"}
-            {activeWing === "ladies" && "Showing 11 Ladies leaders · Click any card for profile"}
-          </p>
         </div>
       </section>
 
@@ -315,24 +425,20 @@ export default function LeadershipPage() {
         <section
           key={`exec-${activeWing}`}
           id="foundation-team"
-          className="animate-fade-slide-up bg-light-surface-container-low py-28 border-b border-light-outline-variant"
+          className="animate-fade-slide-up py-16"
         >
-          <div className="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-16">
-            <div className="text-center max-w-2xl mx-auto flex flex-col items-center gap-3">
-              <span className="px-3.5 py-1 rounded-full bg-light-surface border border-light-outline-variant font-pro-display text-xs font-bold tracking-[0.14em] uppercase text-light-secondary">
-                Executive Board · 9 Members
+          <div className="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-14">
+            <div className="flex flex-col items-center text-center gap-2">
+              <span className="font-pro-display text-xs font-bold tracking-[0.18em] uppercase text-light-secondary">
+                Executive Board · 09 Members
               </span>
-              <h2 className="font-pro-display text-2xl sm:text-4xl font-bold tracking-tight text-light-primary mt-1">
+              <h3 className="font-pro-display font-bold text-2xl sm:text-4xl leading-[1.25] tracking-normal text-light-primary">
                 Kokan Cultural Foundation Team
-              </h2>
-              <p className="font-pro-body text-sm sm:text-base text-light-on-surface-variant text-pretty">
-                Presiding officers and executive committee members guiding institutional governance
-                and community stewardship.
-              </p>
+              </h3>
             </div>
 
-            {/* Presiding Officers */}
-            <div className="max-w-5xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-stretch">
+            {/* Presiding Officers (Chairman & President) */}
+            <div className="max-w-4xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-10">
               {PRESIDING_LEADERS.map((leader) => (
                 <article
                   key={leader.id}
@@ -346,46 +452,52 @@ export default function LeadershipPage() {
                     }
                   }}
                   aria-label={`View profile for ${leader.name}`}
-                  className="group relative cursor-pointer h-full bg-light-surface rounded-2xl border border-light-outline-variant p-4 flex flex-col sm:flex-row items-stretch gap-6 shadow-[0_10px_28px_-12px_rgba(47,49,146,0.14)] hover:-translate-y-1.5 hover:border-light-primary/40 hover:shadow-[0_24px_48px_-14px_rgba(47,49,146,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-all duration-300 ease-out"
+                  className="group cursor-pointer flex flex-col sm:flex-row items-center sm:items-start gap-6 bg-white rounded-2xl p-5 border border-light-outline-variant/80 shadow-[0_12px_30px_-14px_rgba(47,49,146,0.16)] hover:-translate-y-1.5 hover:border-light-primary/40 hover:shadow-[0_24px_48px_-14px_rgba(47,49,146,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-all duration-300"
                 >
-                  <div className="w-full sm:w-56 h-72 sm:h-auto sm:min-h-[265px] rounded-xl bg-gradient-to-b from-slate-50 to-slate-100 border border-light-outline-variant/80 overflow-hidden shrink-0">
+                  {/* Navy KCF Branded Frame */}
+                  <div className="relative w-44 aspect-[4/5] p-2 rounded-2xl bg-gradient-to-br from-[#16195E] via-light-primary to-[#104D59] shadow-md shrink-0 overflow-hidden">
                     <img
-                      loading="lazy"
-                      src={leader.image}
-                      alt={leader.name}
-                      className="block w-full h-full object-cover object-top"
+                      aria-hidden="true"
+                      src="/images/kcf_logo_white.png"
+                      alt=""
+                      className="pointer-events-none absolute -right-4 -bottom-4 w-24 h-24 object-contain opacity-15"
                     />
-                  </div>
-                  <div className="py-2 pr-2 flex flex-col justify-between text-center sm:text-left flex-1">
-                    <div>
-                      <h3 className="font-pro-display text-xl sm:text-2xl font-bold tracking-tight text-light-primary leading-snug">
-                        {leader.name}
-                      </h3>
-                      <p className="font-pro-display text-xs font-bold tracking-[0.12em] uppercase text-light-secondary mt-1.5">
-                        {leader.role}
-                      </p>
-                      <div className="w-8 h-0.5 bg-light-tertiary rounded-full my-3.5 mx-auto sm:mx-0 transition-all duration-300 group-hover:w-16" />
-                      <p className="font-pro-body text-sm text-light-on-surface-variant leading-relaxed text-pretty">
-                        {leader.bio}
-                      </p>
+                    <div className="relative z-10 w-full h-full rounded-xl overflow-hidden bg-white">
+                      <img
+                        loading="lazy"
+                        src={leader.image}
+                        alt={leader.name}
+                        className="w-full h-full object-cover object-top"
+                      />
                     </div>
-                    <span className="mt-4 inline-flex items-center justify-center sm:justify-start gap-1 font-pro-display text-xs font-bold text-light-primary opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-                      <span>View Full Profile</span>
-                      <span className="material-symbols-outlined text-sm" aria-hidden="true">
+                  </div>
+
+                  <div className="flex flex-col justify-center text-center sm:text-left py-2">
+                    <div className="flex items-center justify-center sm:justify-start gap-2">
+                      <span className="w-2 h-2 rounded-full bg-light-tertiary shrink-0" aria-hidden="true" />
+                      <h4 className="font-pro-display text-xl font-bold text-light-primary leading-snug">
+                        {leader.name}
+                      </h4>
+                    </div>
+                    <p className="font-pro-display text-xs font-bold uppercase tracking-[0.14em] text-light-secondary mt-1">
+                      {leader.role}
+                    </p>
+                    <p className="font-pro-body text-sm text-light-on-surface-variant leading-relaxed mt-3 text-pretty">
+                      {leader.bio}
+                    </p>
+                    <span className="mt-4 inline-flex items-center justify-center sm:justify-start gap-1 font-pro-display text-xs font-bold uppercase tracking-wider text-light-primary group-hover:text-light-secondary transition-colors">
+                      <span>View Profile</span>
+                      <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-0.5" aria-hidden="true">
                         arrow_forward
                       </span>
                     </span>
                   </div>
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-light-primary via-light-tertiary to-light-secondary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-center"
-                  />
                 </article>
               ))}
             </div>
 
-            {/* Executive Committee */}
-            <div className="flex flex-wrap justify-center gap-x-10 gap-y-14 items-stretch">
+            {/* Executive Committee (7 Members) — Reference Navy Framed Portrait Pattern */}
+            <div className="flex flex-wrap justify-center gap-x-10 gap-y-12">
               {FOUNDATION_MEMBERS.map((leader) => (
                 <article
                   key={leader.id}
@@ -399,46 +511,47 @@ export default function LeadershipPage() {
                     }
                   }}
                   aria-label={`View profile for ${leader.name}`}
-                  className="group relative cursor-pointer w-full sm:w-[310px] bg-light-surface rounded-2xl border border-light-outline-variant overflow-hidden flex flex-col shadow-[0_8px_24px_-10px_rgba(27,27,33,0.10)] hover:-translate-y-2 hover:border-light-primary/40 hover:shadow-[0_24px_48px_-14px_rgba(47,49,146,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-all duration-300 ease-out"
+                  className="group cursor-pointer w-full sm:w-[270px] flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-2xl"
                 >
-                  <div className="p-3.5 pb-0">
-                    <div className="w-full h-[315px] rounded-xl bg-gradient-to-b from-slate-50 to-slate-100 border border-light-outline-variant/80 overflow-hidden relative">
+                  {/* Rounded Navy/Teal KCF Watermark Portrait Box */}
+                  <div className="relative w-full h-[290px] p-2.5 rounded-2xl bg-gradient-to-br from-[#16195E] via-light-primary to-[#104D59] shadow-[0_14px_32px_-12px_rgba(47,49,146,0.32)] group-hover:-translate-y-1.5 group-hover:shadow-[0_22px_44px_-12px_rgba(47,49,146,0.42)] transition-all duration-300 overflow-hidden">
+                    <img
+                      aria-hidden="true"
+                      src="/images/kcf_logo_white.png"
+                      alt=""
+                      className="pointer-events-none absolute -right-5 -bottom-5 w-28 h-28 object-contain opacity-15"
+                    />
+                    <div className="relative z-10 w-full h-full rounded-xl overflow-hidden bg-gradient-to-b from-slate-50 to-slate-100">
                       <img
                         loading="lazy"
                         src={leader.image}
                         alt={leader.name}
-                        className="block w-full h-full object-cover object-top"
-                      />
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-light-primary/15 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                        className="w-full h-full object-cover object-top"
                       />
                     </div>
                   </div>
-                  <div className="px-6 py-6 text-center flex-1 flex flex-col items-center justify-between">
-                    <div className="flex flex-col items-center">
-                      <h3 className="font-pro-display text-lg font-bold tracking-tight text-light-primary leading-snug">
+
+                  {/* Clean Editorial Typography Below Box (Reference Pattern) */}
+                  <div className="pt-4 px-1 flex flex-col items-start text-left flex-1">
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-light-tertiary shrink-0" aria-hidden="true" />
+                      <h4 className="font-pro-display text-base font-bold text-light-primary leading-snug">
                         {leader.name}
-                      </h3>
-                      <p className="font-pro-display text-[11px] font-semibold tracking-[0.10em] uppercase text-light-secondary mt-1">
-                        {leader.role}
-                      </p>
-                      <div className="w-8 h-0.5 bg-light-tertiary/80 rounded-full my-3 transition-all duration-300 group-hover:w-14" />
-                      <p className="font-pro-body text-sm text-light-on-surface-variant leading-relaxed text-pretty">
-                        {leader.bio}
-                      </p>
+                      </h4>
                     </div>
-                    <span className="mt-4 inline-flex items-center gap-1 font-pro-display text-xs font-bold text-light-primary opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                    <p className="font-pro-display text-[11px] font-bold uppercase tracking-[0.12em] text-light-secondary mt-0.5 pl-4">
+                      {leader.role}
+                    </p>
+                    <p className="font-pro-body text-xs sm:text-sm text-light-on-surface-variant leading-relaxed mt-2 pl-4 text-pretty">
+                      {leader.bio}
+                    </p>
+                    <span className="mt-3 pl-4 inline-flex items-center gap-1 font-pro-display text-xs font-bold uppercase tracking-wider text-light-primary group-hover:text-light-secondary transition-colors">
                       <span>View Profile</span>
-                      <span className="material-symbols-outlined text-sm" aria-hidden="true">
+                      <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-0.5" aria-hidden="true">
                         arrow_forward
                       </span>
                     </span>
                   </div>
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-light-primary via-light-tertiary to-light-secondary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-center"
-                  />
                 </article>
               ))}
             </div>
@@ -451,23 +564,19 @@ export default function LeadershipPage() {
         <section
           key={`ladies-${activeWing}`}
           id="ladies-team"
-          className="animate-fade-slide-up bg-light-surface py-28 border-b border-light-outline-variant"
+          className="animate-fade-slide-up py-20 border-t border-light-outline-variant/70"
         >
-          <div className="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-16">
-            <div className="text-center max-w-2xl mx-auto flex flex-col items-center gap-3">
-              <span className="px-3.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-pro-display text-xs font-bold tracking-[0.14em] uppercase text-light-secondary">
-                Ladies Leadership · 11 Members
+          <div className="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-14">
+            <div className="flex flex-col items-center text-center gap-2">
+              <span className="font-pro-display text-xs font-bold tracking-[0.18em] uppercase text-light-secondary">
+                Ladies Wing · 11 Members
               </span>
-              <h2 className="font-pro-display text-2xl sm:text-4xl font-bold tracking-tight text-light-primary mt-1">
+              <h3 className="font-pro-display font-bold text-2xl sm:text-4xl leading-[1.25] tracking-normal text-light-primary">
                 Ladies Leadership Team
-              </h2>
-              <p className="font-pro-body text-sm sm:text-base text-light-on-surface-variant text-pretty">
-                Accomplished women leaders across aviation, banking, law, technology, education,
-                and community outreach.
-              </p>
+              </h3>
             </div>
 
-            <div className="flex flex-wrap justify-center gap-x-10 gap-y-14 items-stretch">
+            <div className="flex flex-wrap justify-center gap-x-10 gap-y-12">
               {LADIES_MEMBERS.map((leader) => (
                 <article
                   key={leader.id}
@@ -481,11 +590,11 @@ export default function LeadershipPage() {
                     }
                   }}
                   aria-label={`View profile for ${leader.name}`}
-                  className="group relative cursor-pointer w-full sm:w-[310px] bg-light-surface-container-low/50 rounded-2xl border border-light-outline-variant overflow-hidden flex flex-col shadow-[0_8px_24px_-10px_rgba(27,27,33,0.10)] hover:bg-light-surface hover:-translate-y-2 hover:border-light-primary/40 hover:shadow-[0_24px_48px_-14px_rgba(47,49,146,0.22)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-all duration-300 ease-out"
+                  className="group cursor-pointer w-full sm:w-[270px] flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-2xl"
                 >
-                  <div className="p-3.5 pb-0">
-                    <div className="w-full h-[270px] rounded-xl bg-light-surface-container-low border border-light-outline-variant/80 overflow-hidden relative flex items-center justify-center p-2">
-                      {/* Ambient Blurred Backdrop so frame fills seamlessly without cropping */}
+                  {/* Rounded Navy/Teal Frame + Uncropped Ambient-Backdrop Portrait */}
+                  <div className="relative w-full h-[270px] p-2.5 rounded-2xl bg-gradient-to-br from-[#16195E] via-light-primary to-[#104D59] shadow-[0_14px_32px_-12px_rgba(47,49,146,0.32)] group-hover:-translate-y-1.5 group-hover:shadow-[0_22px_44px_-12px_rgba(47,49,146,0.42)] transition-all duration-300 overflow-hidden">
+                    <div className="relative w-full h-full rounded-xl overflow-hidden bg-light-surface-container-low flex items-center justify-center p-1.5">
                       <img
                         aria-hidden="true"
                         loading="lazy"
@@ -493,40 +602,33 @@ export default function LeadershipPage() {
                         alt=""
                         className="pointer-events-none absolute inset-0 w-full h-full object-cover blur-2xl scale-125 opacity-45"
                       />
-                      {/* Crisp Uncropped Foreground Portrait */}
                       <img
                         loading="lazy"
                         src={leader.image}
                         alt={leader.name}
                         className="relative z-10 h-full w-auto max-w-full object-contain [clip-path:inset(2px_round_8px)] drop-shadow-md"
                       />
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-light-primary/15 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                      />
                     </div>
                   </div>
-                  <div className="px-6 py-6 text-center flex-1 flex flex-col items-center justify-between">
-                    <div className="flex flex-col items-center">
-                      <h3 className="font-pro-display text-lg font-bold tracking-tight text-light-primary leading-snug">
+
+                  {/* Clean Editorial Typography Below Box */}
+                  <div className="pt-4 px-1 flex flex-col items-start text-left flex-1">
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-light-tertiary shrink-0" aria-hidden="true" />
+                      <h4 className="font-pro-display text-base font-bold text-light-primary leading-snug">
                         {leader.name}
-                      </h3>
-                      <div className="w-8 h-0.5 bg-light-tertiary/80 rounded-full my-3 transition-all duration-300 group-hover:w-14" />
-                      <p className="font-pro-body text-sm text-light-on-surface-variant leading-relaxed text-pretty">
-                        {leader.bio}
-                      </p>
+                      </h4>
                     </div>
-                    <span className="mt-4 inline-flex items-center gap-1 font-pro-display text-xs font-bold text-light-primary opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                    <p className="font-pro-body text-xs sm:text-sm text-light-on-surface-variant leading-relaxed mt-2 pl-4 text-pretty">
+                      {leader.bio}
+                    </p>
+                    <span className="mt-3 pl-4 inline-flex items-center gap-1 font-pro-display text-xs font-bold uppercase tracking-wider text-light-primary group-hover:text-light-secondary transition-colors">
                       <span>View Profile</span>
-                      <span className="material-symbols-outlined text-sm" aria-hidden="true">
+                      <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-0.5" aria-hidden="true">
                         arrow_forward
                       </span>
                     </span>
                   </div>
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-light-primary via-light-tertiary to-light-secondary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-center"
-                  />
                 </article>
               ))}
             </div>
@@ -534,35 +636,104 @@ export default function LeadershipPage() {
         </section>
       )}
 
-      {/* CENTERED CLOSING INVITATION */}
-      <section className="bg-light-secondary text-light-on-secondary py-28">
-        <div className="max-w-5xl mx-auto px-gutter-xl flex flex-col items-center text-center gap-8">
-          <div className="flex flex-col gap-3 max-w-2xl">
-            <h2 className="font-pro-display text-2xl sm:text-3xl font-bold tracking-tight text-light-on-secondary">
-              Partner with the Kokan Cultural Foundation
-            </h2>
-            <p className="font-pro-body text-base text-light-on-secondary/85">
-              International Kokan Festival 2026 · 25–27 December 2026 · Saboo Siddik College
-              Ground, Byculla, Mumbai
-            </p>
-          </div>
+      {/* OUTLINED WATERMARK & FESTIVAL HERITAGE FEATURE CARD (Reference Middle Showcase) */}
+      <section className="relative py-20 overflow-hidden">
+        <div className="max-w-5xl mx-auto px-gutter-xl relative">
+          {/* Large Outlined Background Typography */}
+          <p
+            aria-hidden="true"
+            style={{ WebkitTextStroke: "1.5px rgba(47, 49, 146, 0.14)", color: "transparent" }}
+            className="pointer-events-none select-none font-pro-display font-extrabold text-5xl sm:text-7xl lg:text-8xl tracking-tight text-center -mb-6 sm:-mb-9"
+          >
+            heritage &amp; future
+          </p>
 
-          <div className="w-full max-w-3xl grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 pt-2">
+          <div className="relative max-w-3xl mx-auto pt-4 pb-6 px-4">
+            {/* Geometric Coastal Cyan Accents */}
+            <div
+              aria-hidden="true"
+              className="hidden sm:block absolute top-0 left-0 w-32 h-32 rounded-3xl bg-light-tertiary/65"
+            />
+            <div
+              aria-hidden="true"
+              className="hidden sm:block absolute bottom-0 right-0 w-24 h-24 rounded-full bg-light-tertiary/75"
+            />
+
+            <div className="relative z-10 rounded-2xl overflow-hidden shadow-[0_28px_60px_-16px_rgba(15,18,74,0.45)] border border-light-outline-variant">
+              <img
+                loading="lazy"
+                src="/images/mela_audience_packed.jpg"
+                alt="Packed community auditorium at Kokan Mela"
+                className="w-full h-64 sm:h-80 object-cover"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-gradient-to-t from-[#0F124A]/95 via-[#0F124A]/55 to-transparent"
+              />
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div>
+                  <h3 className="font-pro-display text-2xl sm:text-3xl font-bold tracking-normal text-white leading-[1.25]">
+                    Celebrating{" "}
+                    <span className="text-light-tertiary">Heritage</span> &amp;{" "}
+                    <span className="text-light-tertiary">Community</span>
+                  </h3>
+                  <p className="font-pro-body text-xs sm:text-sm text-white/85 mt-2 max-w-md leading-relaxed">
+                    Relive the milestones of Kokan Mela 2020 as we prepare for December 2026 in Mumbai.
+                  </p>
+                </div>
+                <Link
+                  href="/gallery"
+                  className="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-xs sm:text-sm font-bold uppercase tracking-wider hover:bg-white hover:text-light-primary transition-colors"
+                >
+                  <span>Explore Gallery</span>
+                  <span className="material-symbols-outlined text-base" aria-hidden="true">
+                    arrow_forward
+                  </span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SLANTED DEEP NAVY CLOSING INVITATION */}
+      <section className="relative bg-gradient-to-br from-[#0F124A] via-light-primary to-[#104D59] text-white pt-28 pb-24 overflow-hidden">
+        <svg
+          viewBox="0 0 1440 72"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          className="pointer-events-none absolute top-0 inset-x-0 w-full h-12 sm:h-16"
+        >
+          <polygon points="0,0 1440,0 0,72" className="fill-[#FAF8FC]" />
+        </svg>
+
+        <div className="relative max-w-4xl mx-auto px-gutter-xl flex flex-col items-center text-center gap-7">
+          <h2 className="font-pro-display font-bold text-3xl sm:text-4xl text-white text-balance leading-[1.25] tracking-normal">
+            Partner With the{" "}
+            <span className="text-light-tertiary">Kokan Cultural</span>{" "}
+            Foundation
+          </h2>
+          <p className="font-pro-body text-base text-white/85 max-w-xl">
+            International Kokan Festival 2026 · 25–27 December 2026 · Saboo Siddik College Ground,
+            Byculla, Mumbai
+          </p>
+
+          <div className="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
             <Link
               href="/sponsorship#partner-invitation"
-              className="w-full min-h-[70px] inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-lg sm:text-xl font-bold tracking-tight shadow-lg hover:bg-light-surface hover:text-light-primary hover:-translate-y-0.5 hover:shadow-xl transition-all duration-200"
+              className="w-full min-h-[64px] inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-base sm:text-lg font-bold tracking-tight shadow-lg hover:bg-white hover:text-light-primary hover:-translate-y-0.5 transition-all duration-200"
             >
-              <span className="material-symbols-outlined text-2xl" aria-hidden="true">
+              <span className="material-symbols-outlined text-xl" aria-hidden="true">
                 handshake
               </span>
               <span>Become a Partner</span>
             </Link>
             <Link
               href="/about"
-              className="w-full min-h-[70px] inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full border-2 border-light-on-secondary/45 text-light-on-secondary font-pro-display text-lg sm:text-xl font-bold tracking-tight hover:bg-light-on-secondary/10 hover:-translate-y-0.5 transition-all duration-200"
+              className="w-full min-h-[64px] inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full border-2 border-white/40 text-white font-pro-display text-base sm:text-lg font-bold tracking-tight hover:bg-white/10 hover:-translate-y-0.5 transition-all duration-200"
             >
               <span>About the Foundation</span>
-              <span className="material-symbols-outlined text-2xl" aria-hidden="true">
+              <span className="material-symbols-outlined text-xl" aria-hidden="true">
                 arrow_forward
               </span>
             </Link>
@@ -599,26 +770,30 @@ export default function LeadershipPage() {
             <div className="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
               <div className="sm:col-span-5">
                 {selectedLeader.wing === "Foundation Executive Board" ? (
-                  <div className="w-full aspect-[4/5] rounded-xl bg-gradient-to-b from-slate-50 to-slate-100 border border-light-outline-variant overflow-hidden">
-                    <img
-                      src={selectedLeader.image}
-                      alt={selectedLeader.name}
-                      className="w-full h-full object-cover object-top"
-                    />
+                  <div className="w-full aspect-[4/5] p-2 rounded-2xl bg-gradient-to-br from-[#16195E] via-light-primary to-[#104D59]">
+                    <div className="w-full h-full rounded-xl overflow-hidden bg-gradient-to-b from-slate-50 to-slate-100">
+                      <img
+                        src={selectedLeader.image}
+                        alt={selectedLeader.name}
+                        className="w-full h-full object-cover object-top"
+                      />
+                    </div>
                   </div>
                 ) : (
-                  <div className="w-full h-64 rounded-xl bg-light-surface-container-low border border-light-outline-variant overflow-hidden relative flex items-center justify-center p-2">
-                    <img
-                      aria-hidden="true"
-                      src={selectedLeader.image}
-                      alt=""
-                      className="pointer-events-none absolute inset-0 w-full h-full object-cover blur-2xl scale-125 opacity-45"
-                    />
-                    <img
-                      src={selectedLeader.image}
-                      alt={selectedLeader.name}
-                      className="relative z-10 h-full w-auto max-w-full object-contain [clip-path:inset(2px_round_8px)] drop-shadow-md"
-                    />
+                  <div className="w-full h-64 p-2 rounded-2xl bg-gradient-to-br from-[#16195E] via-light-primary to-[#104D59]">
+                    <div className="w-full h-full rounded-xl bg-light-surface-container-low overflow-hidden relative flex items-center justify-center p-2">
+                      <img
+                        aria-hidden="true"
+                        src={selectedLeader.image}
+                        alt=""
+                        className="pointer-events-none absolute inset-0 w-full h-full object-cover blur-2xl scale-125 opacity-45"
+                      />
+                      <img
+                        src={selectedLeader.image}
+                        alt={selectedLeader.name}
+                        className="relative z-10 h-full w-auto max-w-full object-contain [clip-path:inset(2px_round_8px)] drop-shadow-md"
+                      />
+                    </div>
                   </div>
                 )}
               </div>

@@ -17,7 +17,7 @@ export default function SponsorshipPage() {
       {/* FOUR SPONSORSHIP PACKAGES */}
       <section className="bg-light-surface-container-low py-section-lg">
         <div className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-start">
 
             {/* Event Partner */}
             <article data-component-id="card-action" data-component-type="card" data-component-variant="action" className="min-w-0 bg-light-surface rounded-xl border-2 border-light-primary p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg shadow-md transition-[border-color,box-shadow,transform] duration-200 hover:shadow-lg active:translate-y-px focus-within:ring-2 focus-within:ring-light-primary/30">
