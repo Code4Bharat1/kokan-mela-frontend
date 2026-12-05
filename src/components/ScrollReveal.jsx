@@ -15,6 +15,12 @@ export function ScrollReveal({ children, direction = "left", delay = 0, classNam
       return;
     }
 
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.95) {
+      setShown(true);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -29,14 +35,19 @@ export function ScrollReveal({ children, direction = "left", delay = 0, classNam
     return () => observer.disconnect();
   }, []);
 
-  const hiddenTransform = direction === "right" ? "translate-x-7" : "-translate-x-7";
+  const hiddenTransform =
+    direction === "right"
+      ? "translate-x-7"
+      : direction === "up"
+        ? "translate-y-4"
+        : "-translate-x-7";
 
   return (
     <div
       ref={ref}
       style={delay ? { transitionDelay: `${delay}ms` } : undefined}
       className={`transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.2,0,0,1)] ${
-        shown ? "opacity-100 translate-x-0" : `opacity-0 ${hiddenTransform}`
+        shown ? "opacity-100 translate-x-0 translate-y-0" : `opacity-0 ${hiddenTransform}`
       } ${className}`}
     >
       {children}
