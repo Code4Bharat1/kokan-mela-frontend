@@ -123,8 +123,8 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
           </div>
         </div>
 
-        {/* Sticky Chapter Filter Bar */}
-        <div className="sticky top-[80px] z-20 -mx-6 px-6 lg:mx-0 lg:px-0 py-3 bg-white/95 backdrop-blur-sm border-b border-navy-blue/10 flex items-center justify-between gap-6">
+        {/* Sticky Chapter Filter Bar — docked flush below SiteHeader (h-16 + 1px border = 65px) */}
+        <div className="sticky top-[65px] z-30 -mx-6 px-6 lg:-mx-8 lg:px-8 py-3 bg-white border-b border-navy-blue/15 shadow-[0_6px_18px_-10px_rgba(47,49,146,0.16)] flex items-center justify-between gap-6">
           <div
             role="tablist"
             aria-label="Filter archive by category"
@@ -144,7 +144,7 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
                   className={
                     isSelected
                       ? "shrink-0 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-[4px] bg-navy-blue text-white font-editorial-sans text-[13px] font-semibold tracking-[0.02em] border-b-2 border-coastal-cyan transition-all duration-150"
-                      : "shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-[4px] bg-soft-background/70 text-navy-blue/80 font-editorial-sans text-[13px] font-medium tracking-[0.02em] hover:bg-soft-background hover:text-navy-blue transition-all duration-150"
+                      : "shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-[4px] bg-soft-background text-navy-blue/80 font-editorial-sans text-[13px] font-medium tracking-[0.02em] hover:bg-light-primary-container/60 hover:text-navy-blue transition-all duration-150"
                   }
                 >
                   <span

@@ -24,7 +24,7 @@ export const MOSAIC_PHOTOS = [
     category: "stalls",
     title: "Exhibition Hall Overview",
     context: "Main Pavilion · Saboo Siddik Ground",
-    slot: "stack-2",
+    slot: "wide",
   },
   {
     id: "award-felicitation",
@@ -33,7 +33,7 @@ export const MOSAIC_PHOTOS = [
     category: "stage",
     title: "Community Honours & Felicitations",
     context: "Felicitation Ceremony · Main Stage",
-    slot: "wide",
+    slot: "stack-2",
   },
   {
     id: "martial-arts",

@@ -24,7 +24,7 @@ function MosaicFigure({
             alt={photo.alt}
             fill
             sizes={sizes}
-            className="object-cover object-center"
+            className="object-cover object-top"
           />
           <div
             aria-hidden="true"
@@ -52,17 +52,17 @@ function MosaicFigure({
 }
 
 export function MosaicGallery({ photos, onSelectPhoto }) {
-  const dominant = photos[0];
-  const stackTop = photos[1];
-  const stackBottom = photos[2];
-  const wideBand = photos[3];
-  const bottomRow = photos.slice(4, 8);
+  const dominant = photos.find((p) => p.slot === "dominant");
+  const stackTop = photos.find((p) => p.slot === "stack-1");
+  const stackBottom = photos.find((p) => p.slot === "stack-2");
+  const wideBand = photos.find((p) => p.slot === "wide");
+  const bottomRow = photos.filter((p) => p.slot === "row");
 
   return (
     <section
       id="curated-mosaic"
       aria-labelledby="mosaic-heading"
-      className="bg-white py-14 md:py-20 lg:py-[160px]"
+      className="bg-white py-12 md:py-16 lg:py-20"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Section Heading with oversized 2020 typographic watermark */}
@@ -95,7 +95,7 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
                 aspectClass="aspect-[4/5] md:aspect-[4/3] lg:aspect-[4/5]"
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 titleSize="large"
-                onClick={() => onSelectPhoto(photos, 0)}
+                onClick={() => onSelectPhoto(photos, photos.indexOf(dominant))}
               />
             </div>
           )}
@@ -106,7 +106,7 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
                 photo={stackTop}
                 aspectClass="aspect-[4/3]"
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 40vw"
-                onClick={() => onSelectPhoto(photos, 1)}
+                onClick={() => onSelectPhoto(photos, photos.indexOf(stackTop))}
               />
             )}
             {stackBottom && (
@@ -114,7 +114,7 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
                 photo={stackBottom}
                 aspectClass="aspect-[4/3]"
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 40vw"
-                onClick={() => onSelectPhoto(photos, 2)}
+                onClick={() => onSelectPhoto(photos, photos.indexOf(stackBottom))}
               />
             )}
           </div>
@@ -129,7 +129,7 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
                 aspectClass="aspect-[16/9] md:aspect-[21/9]"
                 sizes="100vw"
                 titleSize="large"
-                onClick={() => onSelectPhoto(photos, 3)}
+                onClick={() => onSelectPhoto(photos, photos.indexOf(wideBand))}
               />
             </div>
           </div>
@@ -137,13 +137,13 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
 
         {/* Row 3: 4 smaller frames at 3-col each */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6">
-          {bottomRow.map((photo, idx) => (
+          {bottomRow.map((photo) => (
             <div key={photo.id} className="lg:col-span-3">
               <MosaicFigure
                 photo={photo}
                 aspectClass="aspect-[4/3]"
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                onClick={() => onSelectPhoto(photos, 4 + idx)}
+                onClick={() => onSelectPhoto(photos, photos.indexOf(photo))}
               />
             </div>
           ))}
