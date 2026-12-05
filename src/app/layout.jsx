@@ -27,7 +27,10 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body className="bg-light-surface text-light-on-surface font-body antialiased">
+      <body
+        className="bg-light-surface text-light-on-surface font-body antialiased"
+        suppressHydrationWarning
+      >
         <SplashScreen />
         <div className="min-h-screen flex flex-col">
           <SiteHeader />
