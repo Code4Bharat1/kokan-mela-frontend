@@ -2,21 +2,13 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import type { GalleryPhoto } from "@/data/galleryData";
-
-interface LightboxProps {
-  photos: GalleryPhoto[];
-  activeIndex: number | null;
-  onClose: () => void;
-  onNavigate: (nextIndex: number) => void;
-}
 
 export function Lightbox({
   photos,
   activeIndex,
   onClose,
   onNavigate,
-}: LightboxProps) {
+}) {
   const [visible, setVisible] = useState(false);
   const isOpen = activeIndex !== null && photos[activeIndex] !== undefined;
   const currentPhoto = isOpen ? photos[activeIndex] : null;
@@ -31,7 +23,7 @@ export function Lightbox({
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
-    function handleKeyDown(event: KeyboardEvent) {
+    function handleKeyDown(event) {
       if (event.key === "Escape") {
         onClose();
       } else if (event.key === "ArrowRight" && activeIndex !== null) {

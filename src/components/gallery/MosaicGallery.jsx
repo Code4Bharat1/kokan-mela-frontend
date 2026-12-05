@@ -1,20 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import type { GalleryPhoto, MosaicPhoto } from "@/data/galleryData";
-
-interface MosaicGalleryProps {
-  photos: MosaicPhoto[];
-  onSelectPhoto: (photos: GalleryPhoto[], index: number) => void;
-}
-
-interface MosaicFigureProps {
-  photo: MosaicPhoto;
-  aspectClass: string;
-  sizes: string;
-  titleSize?: "large" | "default";
-  onClick: () => void;
-}
 
 function MosaicFigure({
   photo,
@@ -22,7 +8,7 @@ function MosaicFigure({
   sizes,
   titleSize = "default",
   onClick,
-}: MosaicFigureProps) {
+}) {
   return (
     <figure className="m-0">
       <button
@@ -65,7 +51,7 @@ function MosaicFigure({
   );
 }
 
-export function MosaicGallery({ photos, onSelectPhoto }: MosaicGalleryProps) {
+export function MosaicGallery({ photos, onSelectPhoto }) {
   const dominant = photos[0];
   const stackTop = photos[1];
   const stackBottom = photos[2];
@@ -134,7 +120,7 @@ export function MosaicGallery({ photos, onSelectPhoto }: MosaicGalleryProps) {
           </div>
         </div>
 
-        {/* Row 2: Wide 12-col cinematic letterbox band (48px gap above) */}
+        {/* Row 2: Wide 12-col cinematic letterbox band */}
         {wideBand && (
           <div className="mt-12 grid grid-cols-12 gap-6">
             <div className="col-span-12">
@@ -149,7 +135,7 @@ export function MosaicGallery({ photos, onSelectPhoto }: MosaicGalleryProps) {
           </div>
         )}
 
-        {/* Row 3: 4 smaller frames at 3-col each (48px gap above) */}
+        {/* Row 3: 4 smaller frames at 3-col each */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6">
           {bottomRow.map((photo, idx) => (
             <div key={photo.id} className="lg:col-span-3">
