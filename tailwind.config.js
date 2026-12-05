@@ -1,12 +1,12 @@
-import type { Config } from "tailwindcss";
 import forms from "@tailwindcss/forms";
 
-const config: Config = {
+/** @type {import('tailwindcss').Config} */
+const config = {
   darkMode: "class",
   content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/pages/**/*.{js,jsx,mdx}",
+    "./src/components/**/*.{js,jsx,mdx}",
+    "./src/app/**/*.{js,jsx,mdx}",
   ],
   theme: {
     extend: {
@@ -59,8 +59,10 @@ const config: Config = {
         "page-margin": "24px",
       },
       fontFamily: {
-        display: ['"Cormorant"', "sans-serif"],
-        headline: ['"Cormorant"', "sans-serif"],
+        display: ['"Cormorant"', "serif"],
+        headline: ['"Cormorant"', "serif"],
+        "editorial-serif": ['"Playfair Display"', '"Cormorant"', "serif"],
+        "editorial-sans": ['"Plus Jakarta Sans"', '"Lato"', "sans-serif"],
         title: ['"Lato"', "sans-serif"],
         body: ['"Lato"', "sans-serif"],
         label: ['"Lato"', "sans-serif"],

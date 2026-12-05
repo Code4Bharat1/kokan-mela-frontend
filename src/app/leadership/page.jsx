@@ -3,18 +3,7 @@
 import Link from "next/link";
 import { useRef, useState } from "react";
 
-type WingFilter = "all" | "executive" | "ladies";
-
-interface Leader {
-  id: string;
-  name: string;
-  role?: string;
-  bio: string;
-  image: string;
-  wing: "Foundation Executive Board" | "Ladies Leadership Team";
-}
-
-const PRESIDING_LEADERS: Leader[] = [
+const PRESIDING_LEADERS = [
   {
     id: "aziz-sawant",
     name: "Dr. Aziz Sawant",
@@ -33,7 +22,7 @@ const PRESIDING_LEADERS: Leader[] = [
   },
 ];
 
-const FOUNDATION_MEMBERS: Leader[] = [
+const FOUNDATION_MEMBERS = [
   {
     id: "imran-alvi",
     name: "Imran Alvi",
@@ -92,7 +81,7 @@ const FOUNDATION_MEMBERS: Leader[] = [
   },
 ];
 
-const LADIES_MEMBERS: Leader[] = [
+const LADIES_MEMBERS = [
   {
     id: "ajas-patankar",
     name: "Ajas Fatima Patankar",
@@ -172,23 +161,23 @@ const LADIES_MEMBERS: Leader[] = [
   },
 ];
 
-const ALL_LEADERS: Leader[] = [...PRESIDING_LEADERS, ...FOUNDATION_MEMBERS, ...LADIES_MEMBERS];
+const ALL_LEADERS = [...PRESIDING_LEADERS, ...FOUNDATION_MEMBERS, ...LADIES_MEMBERS];
 
-const FILTER_OPTIONS: { id: WingFilter; label: string; count: number }[] = [
+const FILTER_OPTIONS = [
   { id: "all", label: "All Leadership", count: 20 },
   { id: "executive", label: "Foundation Team", count: 9 },
   { id: "ladies", label: "Ladies Leadership", count: 11 },
 ];
 
 export default function LeadershipPage() {
-  const [activeWing, setActiveWing] = useState<WingFilter>("all");
-  const [selectedLeader, setSelectedLeader] = useState<Leader | null>(null);
-  const dialogRef = useRef<HTMLDialogElement>(null);
+  const [activeWing, setActiveWing] = useState("all");
+  const [selectedLeader, setSelectedLeader] = useState(null);
+  const dialogRef = useRef(null);
 
   const showExecutive = activeWing === "all" || activeWing === "executive";
   const showLadies = activeWing === "all" || activeWing === "ladies";
 
-  function openProfile(leader: Leader) {
+  function openProfile(leader) {
     setSelectedLeader(leader);
     dialogRef.current?.showModal();
   }
@@ -198,7 +187,7 @@ export default function LeadershipPage() {
     setSelectedLeader(null);
   }
 
-  function stepProfile(direction: -1 | 1) {
+  function stepProfile(direction) {
     if (!selectedLeader) return;
     const idx = ALL_LEADERS.findIndex((l) => l.id === selectedLeader.id);
     if (idx === -1) return;
