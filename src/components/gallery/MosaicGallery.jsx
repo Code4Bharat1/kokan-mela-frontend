@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 function MosaicFigure({
   photo,
@@ -66,7 +67,7 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Section Heading */}
-        <div className="mb-12 lg:mb-16 max-w-3xl flex flex-col gap-3">
+        <ScrollReveal direction="up" className="mb-12 lg:mb-16 max-w-3xl flex flex-col gap-3">
           <span className="font-body text-[12px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan">
             Curated Editorial Selection
           </span>
@@ -74,9 +75,9 @@ export function MosaicGallery({ photos, onSelectPhoto }) {
             id="mosaic-heading"
             className="font-display font-medium text-[36px] md:text-[48px] lg:text-[56px] leading-[1.08] tracking-[-0.015em] text-navy-blue text-balance"
           >
-            Signature Moments of Kokan Mela 2020
+            Signature Moments of Kokan Mela <span className="font-body font-bold tabular-nums tracking-tight">2020</span>
           </h2>
-        </div>
+        </ScrollReveal>
 
         {/* Row 1: 7-col dominant frame + 5-col stacked pair */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 lg:gap-6 items-start">

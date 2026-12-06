@@ -103,8 +103,25 @@ export default function ProgrammesPage() {
   return (
     <>
       {/* PAGE HEADER */}
-      <section className="bg-gradient-to-br from-light-primary via-light-primary to-light-secondary text-light-on-primary py-section-sm border-b border-light-tertiary/30 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <section className="relative bg-gradient-to-br from-[#0F124A] via-light-primary to-[#104D59] text-white py-section-sm border-b border-light-tertiary/30 overflow-hidden">
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.09]"
+        >
+          <defs>
+            <pattern id="programmes-coastal-lattice" width="56" height="56" patternUnits="userSpaceOnUse">
+              <path
+                d="M 28 0 L 56 28 L 28 56 L 0 28 Z"
+                fill="none"
+                stroke="#5EC2EB"
+                strokeWidth="0.8"
+              />
+              <circle cx="28" cy="28" r="2" fill="#FFFFFF" fillOpacity="0.6" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#programmes-coastal-lattice)" />
+        </svg>
+        <div className="relative z-10 max-w-7xl mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div className="lg:col-span-7 flex flex-col gap-gutter-md">
             <span
               data-design-text-token="label-md"

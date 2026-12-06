@@ -1,13 +1,14 @@
 import Link from "next/link";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 export function ClosingCTA() {
   return (
     <section
       aria-labelledby="closing-cta-heading"
-      className="bg-deep-teal text-white border-t-2 border-coastal-cyan/60 py-8 md:py-10"
+      className="bg-deep-teal text-white border-t-2 border-coastal-cyan/60 py-8 md:py-10 overflow-x-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div className="flex flex-col gap-1.5">
+        <ScrollReveal direction="left" className="flex flex-col gap-1.5">
           <span className="font-body text-[11px] font-semibold uppercase tracking-[0.18em] text-coastal-cyan">
             Next Chapter · 25–27 December 2026
           </span>
@@ -20,20 +21,14 @@ export function ClosingCTA() {
               International Kokan Festival 2026
             </span>
           </h2>
-        </div>
+        </ScrollReveal>
 
-        <div className="flex flex-wrap items-center gap-3 shrink-0">
+        <ScrollReveal direction="right" delay={80} className="flex flex-wrap items-center gap-3 shrink-0">
           <Link
             href="/programmes"
-            className="group inline-flex items-center justify-center gap-2 h-[42px] px-6 rounded-full bg-coastal-cyan text-navy-blue font-body text-[13px] font-semibold tracking-[0.02em] hover:bg-white transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coastal-cyan"
+            className="inline-flex items-center justify-center h-[42px] px-6 rounded-full bg-coastal-cyan text-navy-blue font-body text-[13px] font-semibold tracking-[0.02em] hover:bg-white transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coastal-cyan"
           >
             <span>Explore Programmes</span>
-            <span
-              aria-hidden="true"
-              className="material-symbols-outlined text-[17px] transition-transform duration-150 group-hover:translate-x-0.5"
-            >
-              arrow_forward
-            </span>
           </Link>
 
           <Link
@@ -42,7 +37,7 @@ export function ClosingCTA() {
           >
             Become a Partner
           </Link>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

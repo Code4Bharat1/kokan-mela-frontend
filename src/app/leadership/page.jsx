@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRef, useState } from "react";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 const PRESIDING_LEADERS = [
   {
@@ -252,7 +253,7 @@ export default function LeadershipPage() {
         </svg>
 
         <div className="relative max-w-6xl mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-          <div className="lg:col-span-7 flex flex-col gap-6 animate-fade-slide-up">
+          <ScrollReveal direction="left" className="lg:col-span-7 flex flex-col gap-6">
             <div className="flex items-center gap-3">
               <span className="w-8 h-0.5 bg-light-tertiary rounded-full" aria-hidden="true" />
               <span className="font-pro-display text-xs font-bold uppercase tracking-[0.22em] text-light-tertiary">
@@ -279,9 +280,6 @@ export default function LeadershipPage() {
                 className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-sm sm:text-base font-bold tracking-wide shadow-lg hover:bg-white hover:text-light-primary hover:-translate-y-0.5 transition-all duration-200"
               >
                 <span>Meet the Leadership</span>
-                <span className="material-symbols-outlined text-lg" aria-hidden="true">
-                  arrow_forward
-                </span>
               </a>
               <a
                 href="#ladies-team"
@@ -290,10 +288,10 @@ export default function LeadershipPage() {
                 <span>Ladies Wing</span>
               </a>
             </div>
-          </div>
+          </ScrollReveal>
 
           {/* Right Column: Clean Architectural Photo & Glass Stat Pair */}
-          <div className="lg:col-span-5 flex flex-col gap-4 animate-fade-slide-up">
+          <ScrollReveal direction="right" delay={100} className="lg:col-span-5 flex flex-col gap-4">
             <div className="group rounded-2xl overflow-hidden border border-white/20 shadow-[0_24px_54px_-14px_rgba(0,0,0,0.5)] bg-[#141757]">
               <div className="aspect-[16/10] overflow-hidden">
                 <img
@@ -341,7 +339,7 @@ export default function LeadershipPage() {
                 </span>
               </div>
             </div>
-          </div>
+          </ScrollReveal>
         </div>
       </section>
 
@@ -485,11 +483,8 @@ export default function LeadershipPage() {
                     <p className="font-pro-body text-sm text-light-on-surface-variant leading-relaxed mt-3 text-pretty">
                       {leader.bio}
                     </p>
-                    <span className="mt-4 inline-flex items-center justify-center sm:justify-start gap-1 font-pro-display text-xs font-bold uppercase tracking-wider text-light-primary group-hover:text-light-secondary transition-colors">
-                      <span>View Profile</span>
-                      <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-0.5" aria-hidden="true">
-                        arrow_forward
-                      </span>
+                    <span className="mt-4 inline-block font-label text-xs font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors">
+                      View profile
                     </span>
                   </div>
                 </article>
@@ -545,11 +540,8 @@ export default function LeadershipPage() {
                     <p className="font-pro-body text-xs sm:text-sm text-light-on-surface-variant leading-relaxed mt-2 pl-4 text-pretty">
                       {leader.bio}
                     </p>
-                    <span className="mt-3 pl-4 inline-flex items-center gap-1 font-pro-display text-xs font-bold uppercase tracking-wider text-light-primary group-hover:text-light-secondary transition-colors">
-                      <span>View Profile</span>
-                      <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-0.5" aria-hidden="true">
-                        arrow_forward
-                      </span>
+                    <span className="mt-3 pl-4 inline-block font-label text-xs font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors">
+                      View profile
                     </span>
                   </div>
                 </article>
@@ -622,11 +614,8 @@ export default function LeadershipPage() {
                     <p className="font-pro-body text-xs sm:text-sm text-light-on-surface-variant leading-relaxed mt-2 pl-4 text-pretty">
                       {leader.bio}
                     </p>
-                    <span className="mt-3 pl-4 inline-flex items-center gap-1 font-pro-display text-xs font-bold uppercase tracking-wider text-light-primary group-hover:text-light-secondary transition-colors">
-                      <span>View Profile</span>
-                      <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-0.5" aria-hidden="true">
-                        arrow_forward
-                      </span>
+                    <span className="mt-3 pl-4 inline-block font-label text-xs font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors">
+                      View profile
                     </span>
                   </div>
                 </article>
@@ -636,64 +625,41 @@ export default function LeadershipPage() {
         </section>
       )}
 
-      {/* OUTLINED WATERMARK & FESTIVAL HERITAGE FEATURE CARD (Reference Middle Showcase) */}
-      <section className="relative py-20 overflow-hidden">
-        <div className="max-w-5xl mx-auto px-gutter-xl relative">
-          {/* Large Outlined Background Typography */}
-          <p
-            aria-hidden="true"
-            style={{ WebkitTextStroke: "1.5px rgba(47, 49, 146, 0.14)", color: "transparent" }}
-            className="pointer-events-none select-none font-pro-display font-extrabold text-5xl sm:text-7xl lg:text-8xl tracking-tight text-center -mb-6 sm:-mb-9"
-          >
-            heritage &amp; future
-          </p>
-
-          <div className="relative max-w-3xl mx-auto pt-4 pb-6 px-4">
-            {/* Geometric Coastal Cyan Accents */}
-            <div
-              aria-hidden="true"
-              className="hidden sm:block absolute top-0 left-0 w-32 h-32 rounded-3xl bg-light-tertiary/65"
-            />
-            <div
-              aria-hidden="true"
-              className="hidden sm:block absolute bottom-0 right-0 w-24 h-24 rounded-full bg-light-tertiary/75"
-            />
-
-            <div className="relative z-10 rounded-2xl overflow-hidden shadow-[0_28px_60px_-16px_rgba(15,18,74,0.45)] border border-light-outline-variant">
+      {/* FESTIVAL HERITAGE FEATURE */}
+      <section className="bg-light-surface py-16 border-t border-light-on-surface/10 overflow-x-hidden">
+        <ScrollReveal direction="up" className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div className="rounded-xl border border-light-on-surface/10 bg-light-surface-container-low/60 p-4 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+            <div className="lg:col-span-6 overflow-hidden rounded-lg border border-light-on-surface/10">
               <img
                 loading="lazy"
                 src="/images/mela_audience_packed.jpg"
                 alt="Packed community auditorium at Kokan Mela"
-                className="w-full h-64 sm:h-80 object-cover"
+                className="w-full h-64 sm:h-72 object-cover"
               />
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 bg-gradient-to-t from-[#0F124A]/95 via-[#0F124A]/55 to-transparent"
-              />
-              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                <div>
-                  <h3 className="font-pro-display text-2xl sm:text-3xl font-bold tracking-normal text-white leading-[1.25]">
-                    Celebrating{" "}
-                    <span className="text-light-tertiary">Heritage</span> &amp;{" "}
-                    <span className="text-light-tertiary">Community</span>
-                  </h3>
-                  <p className="font-pro-body text-xs sm:text-sm text-white/85 mt-2 max-w-md leading-relaxed">
-                    Relive the milestones of Kokan Mela 2020 as we prepare for December 2026 in Mumbai.
-                  </p>
-                </div>
+            </div>
+
+            <div className="lg:col-span-6 flex flex-col gap-4">
+              <span className="font-label text-label-md font-semibold text-light-secondary">
+                Kokan Mela 2020 · Archive
+              </span>
+              <h3 className="font-display text-headline-lg sm:text-display-lg-mobile font-semibold text-light-primary text-balance">
+                Celebrating heritage and community
+              </h3>
+              <p className="font-body text-body-md text-light-on-surface-variant max-w-prose leading-relaxed">
+                Relive the milestones of Kokan Mela 2020 as we prepare for December 2026 in Mumbai
+              </p>
+              <div className="pt-2">
                 <Link
                   href="/gallery"
-                  className="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-xs sm:text-sm font-bold uppercase tracking-wider hover:bg-white hover:text-light-primary transition-colors"
+                  style={{ "--wipe-color": "#104D59" }}
+                  className="btn-wipe group inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg font-medium transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:-translate-y-0.5 hover:shadow-[0_6px_18px_rgba(47,49,146,0.2)] active:translate-y-0 active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
                 >
-                  <span>Explore Gallery</span>
-                  <span className="material-symbols-outlined text-base" aria-hidden="true">
-                    arrow_forward
-                  </span>
+                  <span>Explore gallery</span>
                 </Link>
               </div>
             </div>
           </div>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* SLANTED DEEP NAVY CLOSING INVITATION */}
@@ -707,7 +673,7 @@ export default function LeadershipPage() {
           <polygon points="0,0 1440,0 0,72" className="fill-[#FAF8FC]" />
         </svg>
 
-        <div className="relative max-w-4xl mx-auto px-gutter-xl flex flex-col items-center text-center gap-7">
+        <ScrollReveal direction="up" className="relative max-w-4xl mx-auto px-gutter-xl flex flex-col items-center text-center gap-7">
           <h2 className="font-pro-display font-bold text-3xl sm:text-4xl text-white text-balance leading-[1.25] tracking-normal">
             Partner With the{" "}
             <span className="text-light-tertiary">Kokan Cultural</span>{" "}
@@ -721,24 +687,23 @@ export default function LeadershipPage() {
           <div className="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
             <Link
               href="/sponsorship#partner-invitation"
-              className="w-full min-h-[64px] inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-light-tertiary text-light-on-tertiary font-pro-display text-base sm:text-lg font-bold tracking-tight shadow-lg hover:bg-white hover:text-light-primary hover:-translate-y-0.5 transition-all duration-200"
+              style={{ "--wipe-color": "#FFFFFF" }}
+              className="btn-wipe group inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-light-tertiary text-light-on-tertiary font-label text-label-lg font-semibold transition-[color,transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:text-light-primary hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.97]"
             >
-              <span className="material-symbols-outlined text-xl" aria-hidden="true">
+              <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                 handshake
               </span>
-              <span>Become a Partner</span>
+              <span>Become a partner</span>
             </Link>
             <Link
               href="/about"
-              className="w-full min-h-[64px] inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full border-2 border-white/40 text-white font-pro-display text-base sm:text-lg font-bold tracking-tight hover:bg-white/10 hover:-translate-y-0.5 transition-all duration-200"
+              style={{ "--wipe-color": "rgba(255, 255, 255, 0.14)" }}
+              className="btn-wipe group inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg border border-white/30 text-white font-label text-label-lg font-medium transition-[border-color,transform] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:border-white/55 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.97]"
             >
-              <span>About the Foundation</span>
-              <span className="material-symbols-outlined text-xl" aria-hidden="true">
-                arrow_forward
-              </span>
+              <span>About the foundation</span>
             </Link>
           </div>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* EXECUTIVE PROFILE SPOTLIGHT MODAL */}

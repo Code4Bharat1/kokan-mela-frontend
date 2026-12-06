@@ -1,10 +1,12 @@
+import { ScrollReveal } from "@/components/ScrollReveal";
+
 export function PullQuote() {
   return (
     <section
       aria-label="Editorial reflection"
       className="relative overflow-hidden bg-soft-background border-y border-navy-blue/10 py-10 md:py-12 lg:py-16"
     >
-      <div className="max-w-4xl mx-auto px-6 lg:px-8 flex flex-col items-center text-center gap-4">
+      <ScrollReveal direction="up" className="max-w-4xl mx-auto px-6 lg:px-8 flex flex-col items-center text-center gap-4">
         <span
           aria-hidden="true"
           className="font-display text-[64px] md:text-[76px] leading-[0.55] text-coastal-cyan/50 select-none"
@@ -28,7 +30,7 @@ export function PullQuote() {
         <p className="font-body font-light text-[15px] md:text-[16px] leading-[1.6] text-navy-blue/75 max-w-[54ch] text-pretty">
           Preserved from our gathering at Saboo Siddik College Ground in Byculla — a visual chronicle of coastal craftsmanship, community elders, and youth culture.
         </p>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }

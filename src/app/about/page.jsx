@@ -200,12 +200,6 @@ export default function AboutPage() {
                 className="group inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-150"
               >
                 <span>Meet the leadership</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
               </Link>
               <Link
                 href="/programmes"
@@ -447,12 +441,6 @@ export default function AboutPage() {
               className="btn-wipe group inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg active:scale-[0.98] transition-transform duration-150"
             >
               <span>View programmes</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
             </Link>
             <Link
               href="/sponsorship"

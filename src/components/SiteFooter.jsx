@@ -116,15 +116,9 @@ export function SiteFooter() {
               <Link
                 href="/sponsorship"
                 style={{ "--wipe-color": "#5EC2EB" }}
-                className="btn-wipe group inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/10 border border-white/15 font-label text-label-md font-medium text-white transition-[color,border-color,transform] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:text-navy-blue hover:border-coastal-cyan active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-coastal-cyan"
+                className="btn-wipe inline-flex items-center px-4 py-2 rounded-lg bg-white/10 border border-white/15 font-label text-label-md font-semibold text-white transition-[color,border-color,transform] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:text-navy-blue hover:border-coastal-cyan active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-coastal-cyan"
               >
                 <span>Become a partner</span>
-                <span
-                  className="material-symbols-outlined text-[16px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
               </Link>
             </div>
           </div>

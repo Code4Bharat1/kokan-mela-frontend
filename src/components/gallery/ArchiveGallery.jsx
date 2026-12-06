@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
+import { ScrollReveal } from "@/components/ScrollReveal";
 import { CATEGORY_DEFINITIONS } from "@/data/galleryData";
 
 const INITIAL_BATCH_SIZE = 12;
@@ -97,7 +98,7 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
         {/* Editorial Exhibition Header */}
         <div className="grid grid-cols-12 gap-6 items-end border-b border-navy-blue/10 pb-8">
-          <div className="col-span-12 lg:col-span-7 flex flex-col gap-3">
+          <ScrollReveal direction="left" className="col-span-12 lg:col-span-7 flex flex-col gap-3">
             <div className="flex items-center gap-3">
               <span className="w-8 h-[2px] bg-coastal-cyan" aria-hidden="true" />
               <span className="font-body text-[12px] font-semibold uppercase tracking-[0.18em] text-deep-teal">
@@ -108,19 +109,19 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
               id="archive-heading"
               className="font-display font-semibold text-[40px] md:text-[54px] lg:text-[64px] leading-[1.04] tracking-[-0.02em] text-navy-blue text-balance"
             >
-              The 2020{" "}
+              The <span className="font-body font-bold tabular-nums tracking-tight">2020</span>{" "}
               <span className="font-semibold text-deep-teal">Collection</span>
             </h2>
-          </div>
+          </ScrollReveal>
 
-          <div className="col-span-12 lg:col-span-5 flex flex-col gap-2 lg:items-end lg:text-right">
+          <ScrollReveal direction="right" delay={80} className="col-span-12 lg:col-span-5 flex flex-col gap-2 lg:items-end lg:text-right">
             <p className="font-body text-[15px] leading-[1.6] text-navy-blue/70 max-w-[40ch]">
               Every frame from Saboo Siddik College Ground — filter by chapter or select any photograph to inspect full-screen.
             </p>
             <p className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-coastal-cyan tabular-nums">
               Showing {visiblePhotos.length} of {filteredPhotos.length} frames
             </p>
-          </div>
+          </ScrollReveal>
         </div>
 
         {/* Sticky Chapter Filter Bar — docked flush below SiteHeader (h-16 + 1px border = 65px) */}
@@ -227,25 +228,31 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
           })}
         </div>
 
-        {/* Batch Reveal Button */}
-        <div className="flex justify-center pt-4">
-          {remainingCount > 0 ? (
+        {/* Batch Reveal Control */}
+        <div className="flex flex-col items-center gap-3 pt-6 border-t border-navy-blue/10">
+          <p className="font-body text-[13px] text-navy-blue/65 tabular-nums">
+            Showing {visiblePhotos.length} of {filteredPhotos.length} photographs
+          </p>
+
+          {remainingCount > 0 && (
             <button
               type="button"
               onClick={handleRevealMore}
-              className="inline-flex items-center justify-center gap-2 h-[44px] px-8 rounded-[4px] border border-navy-blue text-navy-blue font-body text-[14px] font-semibold tracking-[0.02em] hover:bg-navy-blue hover:text-white transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-blue"
+              style={{ "--wipe-color": "#2F3192" }}
+              className="btn-wipe group inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg border border-navy-blue/25 bg-white text-navy-blue font-label text-[14px] font-semibold transition-[color,border-color,transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:text-white hover:border-navy-blue hover:-translate-y-0.5 hover:shadow-[0_6px_16px_rgba(47,49,146,0.16)] active:translate-y-0 active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-blue"
             >
               <span>
                 {visibleCount === INITIAL_BATCH_SIZE && activeCategory === "all"
-                  ? `View Full Archive (${filteredPhotos.length} Photos)`
-                  : `Load ${Math.min(BATCH_INCREMENT, remainingCount)} More (${remainingCount} Remaining)`}
+                  ? "View full archive"
+                  : `Load ${Math.min(BATCH_INCREMENT, remainingCount)} more`}
               </span>
-              <span aria-hidden="true">↓</span>
+              <span
+                className="material-symbols-outlined text-[18px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-y-0.5"
+                aria-hidden="true"
+              >
+                expand_more
+              </span>
             </button>
-          ) : (
-            <p className="font-label text-[12px] font-semibold uppercase tracking-[0.14em] text-navy-blue/55">
-              Showing all {filteredPhotos.length} photographs
-            </p>
           )}
         </div>
       </div>
