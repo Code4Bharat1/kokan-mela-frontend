@@ -377,9 +377,6 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-white mt-1">
                   Event Partner
                 </h3>
-                <p className="font-body text-headline-md font-bold text-white tabular-nums tracking-tight mt-3">
-                  ₹20 lakh
-                </p>
                 <p className="font-body text-body-sm text-light-on-primary/80 mt-3 leading-relaxed">
                   3 stalls (2×2m), 3 souvenir pages, 1.5-min LED promo &amp; premier branding
                 </p>
@@ -400,9 +397,6 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
                   Sponsor
                 </h3>
-                <p className="font-body text-headline-md font-bold text-light-primary tabular-nums tracking-tight mt-3">
-                  ₹10 lakh
-                </p>
                 <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
                   2 stalls (2×2m), 2 souvenir pages, 1-min LED promo &amp; VIP lounge branding
                 </p>
@@ -423,9 +417,6 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
                   Co-Sponsor
                 </h3>
-                <p className="font-body text-headline-md font-bold text-light-primary tabular-nums tracking-tight mt-3">
-                  ₹5 lakh
-                </p>
                 <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
                   1 stall (2×2m), 1 souvenir page, stage LED backdrop &amp; gate branding
                 </p>
@@ -446,12 +437,6 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
                   Donor
                 </h3>
-                <p className="font-body text-headline-md font-bold text-light-primary tabular-nums tracking-tight mt-3">
-                  ₹50,000{" "}
-                  <span className="font-body text-body-sm font-normal text-light-on-surface-variant">
-                    onwards
-                  </span>
-                </p>
                 <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
                   1 souvenir page, main stage logo, VIP lounge &amp; periodic announcements
                 </p>

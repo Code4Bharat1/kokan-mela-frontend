@@ -46,7 +46,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm uppercase">Premier Partner Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Event Partner</h2>
                   </div>
-                  <p data-design-text-token="headline-lg" className="self-end lg:self-auto font-body text-headline-lg font-bold tracking-tight text-light-secondary tabular-nums shrink-0">₹20 lakh</p>
                 </div>
 
                 <details className="group">
@@ -105,7 +104,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm uppercase">Sponsor Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Sponsor</h2>
                   </div>
-                  <p data-design-text-token="headline-lg" className="self-end lg:self-auto font-body text-headline-lg font-bold tracking-tight text-light-secondary tabular-nums shrink-0">₹10 lakh</p>
                 </div>
 
                 <details className="group">
@@ -162,7 +160,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm uppercase">Co-Sponsor Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Co-Sponsor</h2>
                   </div>
-                  <p data-design-text-token="headline-lg" className="self-end lg:self-auto font-body text-headline-lg font-bold tracking-tight text-light-secondary tabular-nums shrink-0">₹5 lakh</p>
                 </div>
 
                 <details className="group">
@@ -216,7 +213,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm uppercase">Donor Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Donor</h2>
                   </div>
-                  <p data-design-text-token="headline-md" className="self-end lg:self-auto font-body text-headline-md font-bold tracking-tight text-light-secondary tabular-nums text-right shrink-0">₹50,000 Onwards</p>
                 </div>
 
                 <details className="group">
