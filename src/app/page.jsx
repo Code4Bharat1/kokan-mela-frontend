@@ -49,15 +49,9 @@ export default function HomePage() {
               <a
                 href="/programmes"
                 style={{ "--wipe-color": "#104D59" }}
-                className="btn-wipe group inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg font-medium transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(47,49,146,0.22)] active:translate-y-0 active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+                className="btn-wipe inline-flex items-center justify-center px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg font-semibold transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(47,49,146,0.22)] active:translate-y-0 active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
               >
                 <span>Explore the festival</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
               </a>
               <a
                 href="/sponsorship"
@@ -89,7 +83,7 @@ export default function HomePage() {
               Kokan Cultural Foundation
             </h2>
             <p className="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose leading-relaxed">
-              Preserving Konkan’s living language, architecture, cuisine, and coastal traditions while connecting families, professionals, and youth with practical pathways for the future.
+              Preserving Konkan’s living heritage, cuisine, and traditions while connecting families and youth with opportunities for the future.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-light-on-surface/10 border-y border-light-on-surface/10 py-4 my-1">
@@ -116,15 +110,9 @@ export default function HomePage() {
             <div className="pt-1">
               <a
                 href="/about"
-                className="group inline-flex items-center gap-2 font-label text-label-lg font-medium text-light-primary transition-colors duration-150 hover:text-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
+                className="font-label text-label-lg font-bold text-light-primary underline underline-offset-4 decoration-light-primary/40 transition-colors duration-150 hover:text-light-secondary hover:decoration-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
               >
-                <span>Read our full story &amp; 5 long-term objectives</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+                Read our story
               </a>
             </div>
           </div>
@@ -162,15 +150,9 @@ export default function HomePage() {
             </div>
             <a
               href="/programmes"
-              className="group inline-flex items-center gap-2 font-label text-label-lg font-medium text-light-primary transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
+              className="font-label text-label-lg font-bold text-light-primary underline underline-offset-4 decoration-light-primary/40 transition-colors duration-150 hover:text-light-secondary hover:decoration-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
             >
-              <span>Explore programmes &amp; reach</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
+              Explore programmes
             </a>
           </div>
 
@@ -263,19 +245,13 @@ export default function HomePage() {
             </div>
             <div className="md:col-span-7 md:border-l md:border-light-on-primary/15 md:pl-gutter-xl flex flex-col gap-gutter-sm">
               <p className="font-body text-body-md text-light-on-primary/85 leading-relaxed">
-                A meaningful platform connecting families, students, employers, and the global Kokani diaspora — built on previous experience, subject to final programme development and outreach.
+                Connecting families, students, employers, and the global Kokani diaspora across three days of culture and enterprise.
               </p>
               <a
                 href="/programmes#why-support"
-                className="group self-start inline-flex items-center gap-2 font-label text-label-lg font-medium text-light-tertiary transition-colors duration-150 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-tertiary"
+                className="self-start font-label text-label-lg font-bold text-light-tertiary underline underline-offset-4 decoration-light-tertiary/50 transition-colors duration-150 hover:text-white hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-tertiary"
               >
-                <span>See why partners support the festival</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+                Why partners support us
               </a>
             </div>
           </div>
@@ -298,15 +274,9 @@ export default function HomePage() {
             </div>
             <a
               href="/gallery"
-              className="group inline-flex items-center gap-2 font-label text-label-lg font-medium text-light-primary transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
+              className="font-label text-label-lg font-bold text-light-primary underline underline-offset-4 decoration-light-primary/40 transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
             >
-              <span>View full photo gallery (60 photos)</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
+              View gallery (60 photos)
             </a>
           </div>
 
@@ -321,21 +291,13 @@ export default function HomePage() {
                 alt="Kokan Mela 2020 Main Stage"
                 className="w-full h-56 sm:h-64 lg:flex-1 object-cover"
               />
-              <div className="px-gutter-md py-3 bg-light-surface border-t border-light-on-surface/10 flex items-center justify-between gap-2 shrink-0">
-                <div>
-                  <p className="font-headline text-headline-sm font-semibold text-light-primary group-hover:text-light-secondary transition-colors duration-150">
-                    Grand main stage celebration
-                  </p>
-                  <p className="font-body text-body-sm text-light-on-surface-variant">
-                    Kokan Mela 2020 · Stage &amp; Awards
-                  </p>
-                </div>
-                <span
-                  className="material-symbols-outlined text-[18px] text-light-on-surface-variant transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-light-primary"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+              <div className="px-gutter-md py-3 bg-light-surface border-t border-light-on-surface/10">
+                <p className="font-headline text-headline-sm font-semibold text-light-primary group-hover:text-light-secondary transition-colors duration-150">
+                  Grand main stage celebration
+                </p>
+                <p className="font-body text-body-sm text-light-on-surface-variant">
+                  Kokan Mela 2020 · Stage &amp; Awards
+                </p>
               </div>
             </a>
 
@@ -397,15 +359,9 @@ export default function HomePage() {
             </div>
             <a
               href="/sponsorship"
-              className="group inline-flex items-center gap-2 font-label text-label-lg font-medium text-light-primary transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
+              className="font-label text-label-lg font-bold text-light-primary underline underline-offset-4 decoration-light-primary/40 transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
             >
-              <span>Compare full deliverables &amp; benefits</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
+              Compare packages
             </a>
           </div>
 
@@ -421,21 +377,12 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-white mt-1">
                   Event Partner
                 </h3>
-                <p className="font-body text-headline-md font-bold text-white tabular-nums tracking-tight mt-3">
-                  ₹20 lakh
-                </p>
                 <p className="font-body text-body-sm text-light-on-primary/80 mt-3 leading-relaxed">
                   3 stalls (2×2m), 3 souvenir pages, 1.5-min LED promo &amp; premier branding
                 </p>
               </div>
-              <div className="pt-3 border-t border-light-on-primary/15 flex items-center justify-between font-label text-label-md font-medium text-light-tertiary group-hover:text-white transition-colors duration-150">
-                <span>View full benefits</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+              <div className="pt-3 border-t border-light-on-primary/15 font-label text-label-md font-bold underline underline-offset-4 decoration-light-tertiary/50 text-light-tertiary group-hover:text-white group-hover:decoration-white transition-colors duration-150">
+                View full benefits
               </div>
             </a>
 
@@ -450,21 +397,12 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
                   Sponsor
                 </h3>
-                <p className="font-body text-headline-md font-bold text-light-primary tabular-nums tracking-tight mt-3">
-                  ₹10 lakh
-                </p>
                 <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
                   2 stalls (2×2m), 2 souvenir pages, 1-min LED promo &amp; VIP lounge branding
                 </p>
               </div>
-              <div className="pt-3 border-t border-light-on-surface/10 flex items-center justify-between font-label text-label-md font-medium text-light-primary group-hover:text-light-secondary transition-colors duration-150">
-                <span>View full benefits</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+              <div className="pt-3 border-t border-light-on-surface/10 font-label text-label-md font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors duration-150">
+                View full benefits
               </div>
             </a>
 
@@ -479,21 +417,12 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
                   Co-Sponsor
                 </h3>
-                <p className="font-body text-headline-md font-bold text-light-primary tabular-nums tracking-tight mt-3">
-                  ₹5 lakh
-                </p>
                 <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
                   1 stall (2×2m), 1 souvenir page, stage LED backdrop &amp; gate branding
                 </p>
               </div>
-              <div className="pt-3 border-t border-light-on-surface/10 flex items-center justify-between font-label text-label-md font-medium text-light-primary group-hover:text-light-secondary transition-colors duration-150">
-                <span>View full benefits</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+              <div className="pt-3 border-t border-light-on-surface/10 font-label text-label-md font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors duration-150">
+                View full benefits
               </div>
             </a>
 
@@ -508,24 +437,12 @@ export default function HomePage() {
                 <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
                   Donor
                 </h3>
-                <p className="font-body text-headline-md font-bold text-light-primary tabular-nums tracking-tight mt-3">
-                  ₹50,000{" "}
-                  <span className="font-body text-body-sm font-normal text-light-on-surface-variant">
-                    onwards
-                  </span>
-                </p>
                 <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
                   1 souvenir page, main stage logo, VIP lounge &amp; periodic announcements
                 </p>
               </div>
-              <div className="pt-3 border-t border-light-on-surface/10 flex items-center justify-between font-label text-label-md font-medium text-light-primary group-hover:text-light-secondary transition-colors duration-150">
-                <span>View full benefits</span>
-                <span
-                  className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                >
-                  arrow_forward
-                </span>
+              <div className="pt-3 border-t border-light-on-surface/10 font-label text-label-md font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors duration-150">
+                View full benefits
               </div>
             </a>
           </div>
@@ -548,15 +465,9 @@ export default function HomePage() {
             </div>
             <a
               href="/leadership"
-              className="group inline-flex items-center gap-2 font-label text-label-lg font-medium text-light-primary transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
+              className="font-label text-label-lg font-bold text-light-primary underline underline-offset-4 decoration-light-primary/40 transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
             >
-              <span>Meet all 9 Foundation &amp; 11 Ladies leaders</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-150 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-0.5"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
+              Meet all 20 leaders
             </a>
           </div>
 
@@ -689,25 +600,13 @@ export default function HomePage() {
                 handshake
               </span>
               <span>Partner with us</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
             </a>
             <a
               href="/programmes"
               style={{ "--wipe-color": "#FFFFFF" }}
-              className="btn-wipe group inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg border border-white/25 text-white font-label text-label-lg font-medium transition-[color,border-color,transform] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:text-light-secondary hover:border-white active:translate-y-0 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="btn-wipe inline-flex items-center justify-center px-5 py-3 rounded-lg border border-white/25 text-white font-label text-label-lg font-semibold transition-[color,border-color,transform] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:text-light-secondary hover:border-white active:translate-y-0 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <span>Explore programmes</span>
-              <span
-                className="material-symbols-outlined text-[16px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1"
-                aria-hidden="true"
-              >
-                arrow_forward
-              </span>
             </a>
           </div>
         </div>

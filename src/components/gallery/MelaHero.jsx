@@ -1,70 +1,63 @@
 import Image from "next/image";
-import Link from "next/link";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 export function MelaHero() {
   return (
     <section
       aria-labelledby="mela-hero-heading"
-      className="relative w-full overflow-hidden bg-navy-blue text-white py-10 md:py-12 lg:py-14 border-b-4 border-coastal-cyan"
+      className="relative w-full overflow-hidden bg-gradient-to-br from-[#0F124A] via-light-primary to-[#104D59] text-white py-12 md:py-16 border-b border-white/10"
     >
+      <svg
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.09]"
+      >
+        <defs>
+          <pattern id="mela-coastal-lattice" width="56" height="56" patternUnits="userSpaceOnUse">
+            <path
+              d="M 28 0 L 56 28 L 28 56 L 0 28 Z"
+              fill="none"
+              stroke="#5EC2EB"
+              strokeWidth="0.8"
+            />
+            <circle cx="28" cy="28" r="2" fill="#FFFFFF" fillOpacity="0.6" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#mela-coastal-lattice)" />
+      </svg>
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Editorial Masthead */}
-          <div className="col-span-12 lg:col-span-6 flex flex-col gap-4">
-            <nav
-              aria-label="Breadcrumb"
-              className="flex items-center gap-2 font-editorial-sans text-[12px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan"
-            >
-              <Link href="/" className="hover:text-white transition-colors duration-150">
-                Home
-              </Link>
-              <span aria-hidden="true" className="text-white/35">
-                /
-              </span>
-              <span>Kokan Mela</span>
-              <span aria-hidden="true" className="text-white/35">
-                /
-              </span>
-              <span className="text-white">2020 Gallery</span>
-            </nav>
+          <ScrollReveal direction="left" className="col-span-12 lg:col-span-6 flex flex-col gap-4">
+            <span className="font-body text-[13px] font-medium text-coastal-cyan">
+              Archival collection · Saboo Siddik Ground, Mumbai
+            </span>
 
             <h1
               id="mela-hero-heading"
-              className="font-editorial-serif font-semibold text-[38px] sm:text-[48px] lg:text-[58px] leading-[1.06] tracking-[-0.02em] text-white"
+              className="font-display font-semibold text-[40px] sm:text-[48px] lg:text-[56px] leading-[1.06] tracking-[-0.02em] text-white text-balance"
             >
-              <span className="italic font-normal text-coastal-cyan">Previous </span>
-              Kokan Mela <span className="text-coastal-cyan">2020</span>
+              Previous Kokan Mela <span className="font-body font-bold text-coastal-cyan tabular-nums tracking-tight">2020</span>
             </h1>
 
-            <p className="font-editorial-sans font-light text-[15px] md:text-[16px] leading-[1.6] text-white/85 max-w-[48ch]">
-              Archival photography from our 2020 gathering — inauguration ceremonies, cultural showcases, artisanal stalls, and community honours.
+            <p className="font-body text-[16px] leading-[1.6] text-white/80 max-w-[46ch] text-pretty">
+              Moments from our 2020 gathering — inauguration ceremonies, cultural showcases, artisanal stalls, and community honours.
             </p>
 
-            {/* Compact Exhibition Metadata & Action */}
-            <div className="pt-4 mt-1 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
-              <span className="font-editorial-sans text-[12px] text-white/80">
-                <strong className="text-coastal-cyan font-semibold">49 Frames</strong> · Saboo Siddik Ground, Mumbai
+            <div className="pt-4 mt-1 border-t border-white/15 flex items-center gap-6 text-[13px] font-body text-white/75 tabular-nums">
+              <span>
+                <strong className="text-white font-semibold">49</strong> archive frames
               </span>
-
-              <a
-                href="#curated-mosaic"
-                className="group inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-coastal-cyan text-navy-blue font-editorial-sans text-[12px] font-bold uppercase tracking-[0.12em] hover:bg-white transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coastal-cyan"
-              >
-                <span>Explore Highlights</span>
-                <span
-                  aria-hidden="true"
-                  className="material-symbols-outlined text-[15px] transition-transform duration-150 group-hover:translate-y-0.5"
-                >
-                  south
-                </span>
-              </a>
+              <span className="text-white/25" aria-hidden="true">·</span>
+              <span>
+                <strong className="text-white font-semibold">11</strong> curated highlights
+              </span>
             </div>
-          </div>
+          </ScrollReveal>
 
           {/* Right Framed Archival Cover */}
-          <div className="col-span-12 lg:col-span-6">
-            <div className="p-2 rounded-[6px] bg-white/10 border border-white/20">
-              <div className="relative w-full aspect-[16/10] overflow-hidden rounded-[4px] bg-deep-teal">
+          <ScrollReveal direction="right" delay={100} className="col-span-12 lg:col-span-6">
+            <div className="p-2 rounded-xl bg-white/10 border border-white/15 shadow-[0_12px_32px_rgba(0,0,0,0.22)]">
+              <div className="relative w-full aspect-[16/10] overflow-hidden rounded-lg bg-deep-teal">
                 <Image
                   src="/images/mela_stage_confetti.jpg"
                   alt="Grand Main Stage Celebration at Kokan Mela 2020 with confetti falling into frame"
@@ -74,16 +67,16 @@ export function MelaHero() {
                   className="object-cover object-center"
                 />
               </div>
-              <div className="pt-2.5 pb-1 px-1 flex items-center justify-between gap-3">
-                <span className="font-editorial-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan">
-                  Grand Main Stage Celebration
+              <div className="pt-3 pb-1 px-1.5 flex items-center justify-between gap-3">
+                <span className="font-body text-[13px] font-semibold text-white">
+                  Grand main stage celebration
                 </span>
-                <span className="font-editorial-sans text-[11px] text-white/70">
-                  Inaugural Evening · 2020
+                <span className="font-body text-[12px] text-white/65 tabular-nums">
+                  Inaugural evening · 2020
                 </span>
               </div>
             </div>
-          </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>

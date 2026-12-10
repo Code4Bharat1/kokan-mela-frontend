@@ -81,7 +81,7 @@ export function AnimatedFootfall() {
       ref={ref}
       aria-label="40,000 to 50,000"
       data-design-text-token="display-lg"
-      className="font-display text-display-lg-mobile md:text-display-lg text-light-tertiary tabular-nums leading-none whitespace-nowrap"
+      className="font-body text-display-lg-mobile md:text-display-lg font-bold tracking-tight text-light-tertiary tabular-nums leading-none whitespace-nowrap"
     >
       <span className="sr-only">40,000–50,000</span>
       <span aria-hidden="true" className="inline-flex items-baseline">

@@ -43,14 +43,9 @@ export function SiteHeader() {
             alt="Kokan Cultural Foundation Logo"
             className="h-9 w-auto object-contain"
           />
-          <div className="flex flex-col">
-            <span className="font-headline text-title-md font-semibold text-light-primary leading-none">
-              Kokan Cultural Foundation
-            </span>
-            <span className="font-body text-[12px] text-light-on-surface-variant leading-tight mt-0.5">
-              25–27 Dec 2026 · Mumbai
-            </span>
-          </div>
+          <span className="font-headline text-title-md font-semibold text-light-primary leading-none">
+            Kokan Cultural Foundation
+          </span>
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1">
@@ -77,15 +72,9 @@ export function SiteHeader() {
           <Link
             href={partnerHref}
             style={{ "--wipe-color": "#104D59" }}
-            className="btn-wipe group hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md font-medium transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:-translate-y-0.5 hover:shadow-[0_6px_16px_rgba(47,49,146,0.2)] active:translate-y-0 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+            className="btn-wipe hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md font-semibold transition-[transform,box-shadow] duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:-translate-y-0.5 hover:shadow-[0_6px_16px_rgba(47,49,146,0.2)] active:translate-y-0 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
           >
             <span>Become a partner</span>
-            <span
-              className="material-symbols-outlined text-[16px] transition-transform duration-200 ease-[cubic-bezier(0.2,0,0,1)] group-hover:translate-x-1"
-              aria-hidden="true"
-            >
-              arrow_forward
-            </span>
           </Link>
 
           <button
@@ -145,12 +134,9 @@ export function SiteHeader() {
               })}
               <Link
                 href={partnerHref}
-                className="mt-gutter-sm inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md font-medium transition-colors duration-150 hover:bg-light-secondary"
+                className="mt-gutter-sm inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-md font-semibold transition-colors duration-150 hover:bg-light-secondary"
               >
                 <span>Become a partner</span>
-                <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
-                  arrow_forward
-                </span>
               </Link>
             </nav>
           </div>

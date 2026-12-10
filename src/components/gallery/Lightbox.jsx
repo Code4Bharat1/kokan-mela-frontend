@@ -68,7 +68,7 @@ export function Lightbox({
         onClick={(e) => e.stopPropagation()}
         className="absolute top-5 inset-x-5 sm:top-7 sm:inset-x-8 flex items-center justify-between pointer-events-none"
       >
-        <span className="pointer-events-auto font-editorial-sans text-[12px] font-medium uppercase tracking-[0.16em] text-white/85 tabular-nums">
+        <span className="pointer-events-auto font-body text-[12px] font-medium uppercase tracking-[0.16em] text-white/85 tabular-nums">
           {activeIndex + 1} / {photos.length}
         </span>
 
@@ -121,12 +121,12 @@ export function Lightbox({
         {(currentPhoto.title || currentPhoto.context) && (
           <div className="w-full max-w-3xl mt-6 flex flex-col gap-1 text-left">
             {currentPhoto.context && (
-              <span className="font-editorial-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan">
+              <span className="font-body text-[11px] font-semibold uppercase tracking-[0.16em] text-coastal-cyan">
                 {currentPhoto.context}
               </span>
             )}
             {currentPhoto.title && (
-              <p className="font-editorial-serif font-medium text-[22px] text-white leading-snug">
+              <p className="font-display font-medium text-[22px] text-white leading-snug">
                 {currentPhoto.title}
               </p>
             )}
