@@ -344,120 +344,14 @@ export default function HomePage() {
         </ScrollReveal>
       </section>
 
-      {/* GLIMPSE 4: SPONSORSHIP PACKAGES */}
+      {/* GLIMPSE 4: LEADERSHIP TEAMS */}
       <section className="bg-light-surface-container-low py-section-lg border-b border-light-on-surface/10">
-        <ScrollReveal direction="right">
-        <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
-            <div className="max-w-2xl flex flex-col gap-gutter-xs">
-              <span className="font-label text-label-md font-semibold text-light-secondary">
-                04 · Sponsorship Packages
-              </span>
-              <h2 className="font-display text-display-lg-mobile sm:text-display-lg font-semibold text-light-primary text-balance">
-                Partner Packages
-              </h2>
-            </div>
-            <a
-              href="/sponsorship"
-              className="font-label text-label-lg font-bold text-light-primary underline underline-offset-4 decoration-light-primary/40 transition-colors duration-150 hover:text-light-secondary shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary"
-            >
-              Compare packages
-            </a>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
-            <a
-              href="/sponsorship"
-              className="group bg-light-primary text-light-on-primary rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-[background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:shadow-[0_10px_28px_rgba(47,49,146,0.22)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
-            >
-              <div>
-                <span className="font-label text-label-sm font-semibold text-light-tertiary">
-                  Premier tier
-                </span>
-                <h3 className="font-headline text-headline-sm font-semibold text-white mt-1">
-                  Event Partner
-                </h3>
-                <p className="font-body text-body-sm text-light-on-primary/80 mt-3 leading-relaxed">
-                  3 stalls (2×2m), 3 souvenir pages, 1.5-min LED promo &amp; premier branding
-                </p>
-              </div>
-              <div className="pt-3 border-t border-light-on-primary/15 font-label text-label-md font-bold underline underline-offset-4 decoration-light-tertiary/50 text-light-tertiary group-hover:text-white group-hover:decoration-white transition-colors duration-150">
-                View full benefits
-              </div>
-            </a>
-
-            <a
-              href="/sponsorship"
-              className="group bg-light-surface rounded-xl border border-light-on-surface/10 p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-[border-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/30 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
-            >
-              <div>
-                <span className="font-label text-label-sm font-medium text-light-secondary">
-                  Major tier
-                </span>
-                <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
-                  Sponsor
-                </h3>
-                <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
-                  2 stalls (2×2m), 2 souvenir pages, 1-min LED promo &amp; VIP lounge branding
-                </p>
-              </div>
-              <div className="pt-3 border-t border-light-on-surface/10 font-label text-label-md font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors duration-150">
-                View full benefits
-              </div>
-            </a>
-
-            <a
-              href="/sponsorship"
-              className="group bg-light-surface rounded-xl border border-light-on-surface/10 p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-[border-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/30 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
-            >
-              <div>
-                <span className="font-label text-label-sm font-medium text-light-secondary">
-                  Associate tier
-                </span>
-                <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
-                  Co-Sponsor
-                </h3>
-                <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
-                  1 stall (2×2m), 1 souvenir page, stage LED backdrop &amp; gate branding
-                </p>
-              </div>
-              <div className="pt-3 border-t border-light-on-surface/10 font-label text-label-md font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors duration-150">
-                View full benefits
-              </div>
-            </a>
-
-            <a
-              href="/sponsorship"
-              className="group bg-light-surface rounded-xl border border-light-on-surface/10 p-gutter-lg flex flex-col justify-between gap-gutter-lg transition-[border-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/30 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
-            >
-              <div>
-                <span className="font-label text-label-sm font-medium text-light-secondary">
-                  Community tier
-                </span>
-                <h3 className="font-headline text-headline-sm font-semibold text-light-primary mt-1">
-                  Donor
-                </h3>
-                <p className="font-body text-body-sm text-light-on-surface-variant mt-3 leading-relaxed">
-                  1 souvenir page, main stage logo, VIP lounge &amp; periodic announcements
-                </p>
-              </div>
-              <div className="pt-3 border-t border-light-on-surface/10 font-label text-label-md font-bold underline underline-offset-4 decoration-light-primary/40 text-light-primary group-hover:text-light-secondary group-hover:decoration-light-secondary transition-colors duration-150">
-                View full benefits
-              </div>
-            </a>
-          </div>
-        </div>
-        </ScrollReveal>
-      </section>
-
-      {/* GLIMPSE 5: LEADERSHIP TEAMS */}
-      <section className="bg-light-surface py-section-lg border-b border-light-on-surface/10">
         <ScrollReveal direction="left">
         <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
             <div className="max-w-2xl flex flex-col gap-gutter-xs">
               <span className="font-label text-label-md font-semibold text-light-secondary">
-                05 · Foundation &amp; Ladies Leadership
+                04 · Foundation &amp; Ladies Leadership
               </span>
               <h2 className="font-display text-display-lg-mobile sm:text-display-lg font-semibold text-light-primary text-balance">
                 Guided by 20 Community Leaders
@@ -484,7 +378,7 @@ export default function HomePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <a
                   href="/leadership"
-                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface-container-low/60 p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-surface hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
+                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
                 >
                   <img
                     loading="lazy"
@@ -502,7 +396,7 @@ export default function HomePage() {
 
                 <a
                   href="/leadership"
-                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface-container-low/60 p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-surface hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
+                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
                 >
                   <img
                     loading="lazy"
@@ -532,7 +426,7 @@ export default function HomePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <a
                   href="/leadership"
-                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface-container-low/60 p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-surface hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
+                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
                 >
                   <img
                     loading="lazy"
@@ -550,7 +444,7 @@ export default function HomePage() {
 
                 <a
                   href="/leadership"
-                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface-container-low/60 p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-light-surface hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
+                  className="group rounded-xl border border-light-on-surface/10 bg-light-surface p-gutter-md flex items-center gap-gutter-md transition-[border-color,background-color,box-shadow] duration-150 ease-[cubic-bezier(0.2,0,0,1)] hover:border-light-primary/25 hover:shadow-[0_6px_20px_rgba(27,27,33,0.06)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
                 >
                   <img
                     loading="lazy"
