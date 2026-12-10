@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export function ScrollReveal({ children, direction = "left", delay = 0, className = "" }) {
+export function ScrollReveal({ children, direction = "up", delay = 0, className = "" }) {
   const ref = useRef(null);
   const [shown, setShown] = useState(false);
 
@@ -15,12 +15,6 @@ export function ScrollReveal({ children, direction = "left", delay = 0, classNam
       return;
     }
 
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight * 0.95) {
-      setShown(true);
-      return;
-    }
-
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -28,7 +22,7 @@ export function ScrollReveal({ children, direction = "left", delay = 0, classNam
           observer.disconnect();
         }
       },
-      { threshold: 0.1, rootMargin: "0px 0px -36px 0px" }
+      { threshold: 0.06, rootMargin: "0px 0px -20px 0px" }
     );
 
     observer.observe(el);
@@ -37,10 +31,10 @@ export function ScrollReveal({ children, direction = "left", delay = 0, classNam
 
   const hiddenTransform =
     direction === "right"
-      ? "translate-x-7"
-      : direction === "up"
-        ? "translate-y-4"
-        : "-translate-x-7";
+      ? "translate-x-8"
+      : direction === "left"
+      ? "-translate-x-8"
+      : "translate-y-6";
 
   return (
     <div

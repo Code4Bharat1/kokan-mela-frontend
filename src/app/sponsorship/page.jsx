@@ -1,9 +1,28 @@
+import { ScrollReveal } from "@/components/ScrollReveal";
+
 export default function SponsorshipPage() {
   return (
-    <>
+    <div className="overflow-x-hidden">
       {/* PAGE HEADER */}
-      <section className="bg-light-primary text-light-on-primary py-section-sm">
-        <div className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-sm">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#0F124A] via-light-primary to-[#104D59] text-white py-section-sm">
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 w-full h-full opacity-[0.09]"
+        >
+          <defs>
+            <pattern id="sponsorship-coastal-lattice" width="56" height="56" patternUnits="userSpaceOnUse">
+              <path
+                d="M 28 0 L 56 28 L 28 56 L 0 28 Z"
+                fill="none"
+                stroke="#5EC2EB"
+                strokeWidth="0.8"
+              />
+              <circle cx="28" cy="28" r="2" fill="#FFFFFF" fillOpacity="0.6" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#sponsorship-coastal-lattice)" />
+        </svg>
+        <ScrollReveal direction="left" className="relative z-10 max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-sm">
           <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-tertiary">Sponsorship Packages</span>
           <h1 data-design-text-token="display-lg" className="font-display text-display-lg text-light-on-primary text-balance">
             Partner Packages &amp; Community Support
@@ -11,12 +30,12 @@ export default function SponsorshipPage() {
           <p data-design-text-token="body-lg" className="font-body text-body-lg text-light-on-primary/85 max-w-2xl text-pretty">
             Every contribution helps bring the festival to life. Review full print, venue, stage, and digital deliverables across all four tiers.
           </p>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* FOUR SPONSORSHIP PACKAGES */}
       <section className="bg-light-surface-container-low py-section-lg">
-        <div className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <ScrollReveal direction="up" className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-start">
 
             {/* Event Partner */}
@@ -27,7 +46,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm uppercase">Premier Partner Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Event Partner</h2>
                   </div>
-                  <p data-design-text-token="headline-lg" className="self-end lg:self-auto font-headline text-headline-lg text-light-secondary tabular-nums shrink-0">₹20 lakh</p>
                 </div>
 
                 <details className="group">
@@ -86,7 +104,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm uppercase">Sponsor Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Sponsor</h2>
                   </div>
-                  <p data-design-text-token="headline-lg" className="self-end lg:self-auto font-headline text-headline-lg text-light-secondary tabular-nums shrink-0">₹10 lakh</p>
                 </div>
 
                 <details className="group">
@@ -143,7 +160,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm uppercase">Co-Sponsor Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Co-Sponsor</h2>
                   </div>
-                  <p data-design-text-token="headline-lg" className="self-end lg:self-auto font-headline text-headline-lg text-light-secondary tabular-nums shrink-0">₹5 lakh</p>
                 </div>
 
                 <details className="group">
@@ -197,7 +213,6 @@ export default function SponsorshipPage() {
                     <span className="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-label text-label-sm uppercase">Donor Package</span>
                     <h2 data-design-text-token="headline-lg" className="font-headline text-headline-lg text-light-primary mt-gutter-sm">Donor</h2>
                   </div>
-                  <p data-design-text-token="headline-md" className="self-end lg:self-auto font-headline text-headline-md text-light-secondary tabular-nums text-right shrink-0">₹50,000 Onwards</p>
                 </div>
 
                 <details className="group">
@@ -247,12 +262,12 @@ export default function SponsorshipPage() {
             </p>
             <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary shrink-0">HERITAGE · COMMUNITY · OPPORTUNITY</span>
           </div>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* PARTNER WITH THE VISION */}
       <section id="partner-invitation" className="bg-light-secondary text-light-on-secondary py-section-lg">
-        <div className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+        <ScrollReveal direction="up" className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
           <div className="max-w-3xl flex flex-col gap-gutter-md">
             <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-tertiary">The Invitation</span>
             <h2 data-design-text-token="display-lg" className="font-display text-display-lg text-light-on-secondary text-balance">
@@ -290,8 +305,8 @@ export default function SponsorshipPage() {
               <span data-design-text-token="label-lg">Request Partnership Discussion</span>
             </a>
           </div>
-        </div>
+        </ScrollReveal>
       </section>
-    </>
+    </div>
   );
 }
