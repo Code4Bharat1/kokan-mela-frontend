@@ -146,7 +146,7 @@ export default function SponsorshipPage() {
               </div>
 
               <footer>
-                <a href="mailto:partnerships@kokanculturalfoundation.org?subject=Enquiry%20for%20Sponsor%20%E2%80%94%20%E2%82%B910%20lakh" aria-label="Enquire for Sponsor — ₹10 lakh" className="inline-flex w-full items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg transition duration-150 hover:bg-light-primary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <a href="mailto:partnerships@kokanculturalfoundation.org?subject=Enquiry%20for%20Sponsor%20%E2%80%94%20%E2%82%B910%20lakh" aria-label="Enquire for Sponsor — ₹10 lakh" className="inline-flex w-full items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition duration-150 hover:bg-light-secondary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                   <span data-design-text-token="label-lg">Enquire for Sponsor</span>
                 </a>
               </footer>
@@ -199,7 +199,7 @@ export default function SponsorshipPage() {
               </div>
 
               <footer>
-                <a href="mailto:partnerships@kokanculturalfoundation.org?subject=Enquiry%20for%20Co-Sponsor%20%E2%80%94%20%E2%82%B95%20lakh" aria-label="Enquire for Co-Sponsor — ₹5 lakh" className="inline-flex w-full items-center justify-center px-gutter-lg py-gutter-md rounded-full border border-light-primary text-light-primary font-label text-label-lg transition duration-150 hover:bg-light-primary-container active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <a href="mailto:partnerships@kokanculturalfoundation.org?subject=Enquiry%20for%20Co-Sponsor%20%E2%80%94%20%E2%82%B95%20lakh" aria-label="Enquire for Co-Sponsor — ₹5 lakh" className="inline-flex w-full items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition duration-150 hover:bg-light-secondary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                   <span data-design-text-token="label-lg">Enquire for Co-Sponsor</span>
                 </a>
               </footer>
@@ -249,7 +249,7 @@ export default function SponsorshipPage() {
               </div>
 
               <footer>
-                <a href="mailto:partnerships@kokanculturalfoundation.org?subject=Enquiry%20for%20Donor%20%E2%80%94%20%E2%82%B950%2C000%20Onwards" aria-label="Enquire for Donor — ₹50,000 onwards" className="inline-flex w-full items-center justify-center px-gutter-lg py-gutter-md rounded-full border border-light-primary text-light-primary font-label text-label-lg transition duration-150 hover:bg-light-primary-container active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <a href="mailto:partnerships@kokanculturalfoundation.org?subject=Enquiry%20for%20Donor%20%E2%80%94%20%E2%82%B950%2C000%20Onwards" aria-label="Enquire for Donor — ₹50,000 onwards" className="inline-flex w-full items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition duration-150 hover:bg-light-secondary active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
                   <span data-design-text-token="label-lg">Enquire as Donor</span>
                 </a>
               </footer>
@@ -266,46 +266,109 @@ export default function SponsorshipPage() {
       </section>
 
       {/* PARTNER WITH THE VISION */}
-      <section id="partner-invitation" className="bg-light-secondary text-light-on-secondary py-section-lg">
-        <ScrollReveal direction="up" className="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
-          <div className="max-w-3xl flex flex-col gap-gutter-md">
-            <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-tertiary">The Invitation</span>
-            <h2 data-design-text-token="display-lg" className="font-display text-display-lg text-light-on-secondary text-balance">
-              Partner with the Vision
-            </h2>
-            <p data-design-text-token="body-lg" className="font-body text-body-lg text-light-on-secondary/90 text-pretty">
-              Let’s make the International Kokan Festival a grand celebration of our heritage — bringing Kokani people together from across the globe, shaping our future, and creating memories that will last for generations. Let’s make the beginning together.
-            </p>
-          </div>
+      <section id="partner-invitation" className="bg-light-surface-container-low text-light-on-surface py-section-lg border-t border-light-outline-variant overflow-x-clip">
+        <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <ScrollReveal direction="left" className="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div className="flex flex-col gap-gutter-sm">
+              <div className="flex items-center gap-3">
+                <span className="w-6 h-px bg-light-secondary animate-rule-expand" aria-hidden="true" />
+                <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-secondary">
+                  The Invitation
+                </span>
+              </div>
+              <h2 data-design-text-token="display-lg" className="font-display text-display-lg-mobile sm:text-display-lg text-light-primary text-balance">
+                Partner with the Vision
+              </h2>
+              <p data-design-text-token="body-lg" className="font-body text-body-lg text-light-on-surface-variant text-pretty leading-relaxed">
+                Let’s make the International Kokan Festival a grand celebration of our heritage — bringing Kokani people together from across the globe, shaping our future, and creating memories that will last for generations.
+              </p>
+            </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-            <div className="bg-light-surface rounded-xl border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
-              <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary">One Vision</span>
-              <p data-design-text-token="body-md" className="font-body text-body-md text-light-on-surface-variant">
-                Celebrating our heritage • Connecting our people • Creating our future
-              </p>
-            </div>
-            <div className="bg-light-surface rounded-xl border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
-              <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary">One Promise</span>
-              <p data-design-text-token="body-md" className="font-body text-body-md text-light-on-surface-variant">
-                Use resources responsibly, deliver agreed benefits, and report outcomes transparently.
-              </p>
-            </div>
-            <div className="bg-light-surface rounded-xl border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-sm">
-              <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary">Next Step</span>
-              <p data-design-text-token="body-md" className="font-body text-body-md text-light-on-surface-variant">
-                Discuss partnership objectives, support areas, deliverables, and a suitable sponsorship package.
-              </p>
-            </div>
-          </div>
+            <ol className="border-t border-light-outline-variant divide-y divide-light-outline-variant">
+              <li className="group relative py-4 px-3 -mx-3 rounded-lg grid grid-cols-12 gap-gutter-md items-baseline transition-colors duration-150 hover:bg-light-surface before:absolute before:left-0 before:top-3 before:bottom-3 before:w-0.5 before:bg-light-primary before:scale-y-0 before:origin-top hover:before:scale-y-100 before:transition-transform before:duration-200">
+                <span className="col-span-2 sm:col-span-1 font-display text-headline-sm text-light-primary tabular-nums transition-transform duration-150 group-hover:translate-x-0.5">
+                  01
+                </span>
+                <div className="col-span-10 sm:col-span-11 flex flex-col gap-0.5">
+                  <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary">
+                    One Vision
+                  </span>
+                  <p data-design-text-token="body-sm" className="font-body text-body-sm text-light-on-surface-variant">
+                    Celebrating our heritage · Connecting our people · Creating our future.
+                  </p>
+                </div>
+              </li>
+              <li className="group relative py-4 px-3 -mx-3 rounded-lg grid grid-cols-12 gap-gutter-md items-baseline transition-colors duration-150 hover:bg-light-surface before:absolute before:left-0 before:top-3 before:bottom-3 before:w-0.5 before:bg-light-primary before:scale-y-0 before:origin-top hover:before:scale-y-100 before:transition-transform before:duration-200">
+                <span className="col-span-2 sm:col-span-1 font-display text-headline-sm text-light-primary tabular-nums transition-transform duration-150 group-hover:translate-x-0.5">
+                  02
+                </span>
+                <div className="col-span-10 sm:col-span-11 flex flex-col gap-0.5">
+                  <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary">
+                    One Promise
+                  </span>
+                  <p data-design-text-token="body-sm" className="font-body text-body-sm text-light-on-surface-variant">
+                    Use resources responsibly, deliver agreed benefits, and report outcomes transparently.
+                  </p>
+                </div>
+              </li>
+              <li className="group relative py-4 px-3 -mx-3 rounded-lg grid grid-cols-12 gap-gutter-md items-baseline transition-colors duration-150 hover:bg-light-surface before:absolute before:left-0 before:top-3 before:bottom-3 before:w-0.5 before:bg-light-primary before:scale-y-0 before:origin-top hover:before:scale-y-100 before:transition-transform before:duration-200">
+                <span className="col-span-2 sm:col-span-1 font-display text-headline-sm text-light-primary tabular-nums transition-transform duration-150 group-hover:translate-x-0.5">
+                  03
+                </span>
+                <div className="col-span-10 sm:col-span-11 flex flex-col gap-0.5">
+                  <span data-design-text-token="label-md" className="font-label text-label-md uppercase text-light-primary">
+                    Next Step
+                  </span>
+                  <p data-design-text-token="body-sm" className="font-body text-body-sm text-light-on-surface-variant">
+                    Discuss partnership objectives, support areas, deliverables, and a suitable package.
+                  </p>
+                </div>
+              </li>
+            </ol>
 
-          <div className="flex flex-wrap items-center gap-gutter-md">
-            <a href="mailto:partnerships@kokanculturalfoundation.org?subject=General%20Partnership%20Enquiry" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" className="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-tertiary">
-              <span className="material-symbols-outlined text-title-md" aria-hidden="true">handshake</span>
-              <span data-design-text-token="label-lg">Request Partnership Discussion</span>
-            </a>
-          </div>
-        </ScrollReveal>
+            <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a
+                href="mailto:partnerships@kokanculturalfoundation.org?subject=General%20Partnership%20Enquiry"
+                data-component-id="button-with-icon"
+                data-component-type="button"
+                data-component-variant="with-icon"
+                className="btn-wipe group inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg active:scale-[0.98] transition-transform duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary"
+              >
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">handshake</span>
+                <span data-design-text-token="label-lg">Request Partnership Discussion</span>
+              </a>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal direction="right" delay={80} className="lg:col-span-6">
+            <div className="group relative overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface shadow-sm">
+              <img
+                loading="lazy"
+                src="/images/support_auditorium.jpg"
+                alt="Packed auditorium of community leaders and families at Kokan Mela"
+                className="w-full h-80 sm:h-[440px] object-cover transition-transform duration-500 ease-[cubic-bezier(0.2,0,0,1)] group-hover:scale-[1.03]"
+              />
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-[#0B0E3D]/90 via-[#0B0E3D]/25 to-transparent"
+                aria-hidden="true"
+              />
+              <div className="absolute bottom-0 inset-x-0 p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-xs text-light-on-primary">
+                <div className="flex items-center gap-2">
+                  <span className="w-5 h-px bg-light-tertiary" aria-hidden="true" />
+                  <span className="font-label text-label-md uppercase tracking-wider text-light-tertiary">
+                    Partnership Desk
+                  </span>
+                </div>
+                <p className="font-headline text-headline-sm text-light-on-primary">
+                  25–27 December 2026 · Saboo Siddik College Ground, Byculla
+                </p>
+                <p className="font-body text-body-sm text-light-on-primary/80">
+                  Direct enquiries: partnerships@kokanculturalfoundation.org
+                </p>
+              </div>
+            </div>
+          </ScrollReveal>
+        </div>
       </section>
     </div>
   );
