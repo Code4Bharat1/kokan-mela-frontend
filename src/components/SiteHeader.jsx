@@ -11,6 +11,7 @@ const NAV_ITEMS = [
   { href: "/gallery", label: "Kokan Mela" },
   { href: "/sponsorship", label: "Sponsorship" },
   { href: "/leadership", label: "Leadership" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function SiteHeader() {

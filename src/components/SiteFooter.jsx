@@ -9,6 +9,7 @@ const FOOTER_LINKS = [
   { href: "/gallery", label: "Previous Kokan Mela" },
   { href: "/sponsorship", label: "Sponsorship Packages" },
   { href: "/leadership", label: "Leadership Teams" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export function SiteFooter() {
