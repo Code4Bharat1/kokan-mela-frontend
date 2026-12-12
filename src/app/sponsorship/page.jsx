@@ -387,7 +387,7 @@ export default function SponsorshipPage() {
                   25–27 December 2026 · Saboo Siddik College Ground, Byculla
                 </p>
                 <p className="font-body text-body-sm text-light-on-primary/80">
-                  Direct enquiries: partnerships@kokanculturalfoundation.org
+                  Direct enquiries: Kokanculturalfoundation@gmail.com
                 </p>
               </div>
             </div>
