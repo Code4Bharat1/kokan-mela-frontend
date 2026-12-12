@@ -6,25 +6,28 @@ export default function HomePage() {
   return (
     <div className="overflow-x-clip">
       {/* MINIMAL STICKY FESTIVAL HIGHLIGHT BAR */}
-      <div className="sticky top-16 z-30 border-b border-light-primary/10 bg-white/90 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-2 flex items-center justify-between gap-4">
+      <div className="sticky top-16 z-30 bg-gradient-to-r from-[#0F124A] via-light-primary to-[#104D59] text-white border-b border-white/15 shadow-[0_6px_18px_rgba(15,18,74,0.18)]">
+        <div className="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-2.5 flex items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5 min-w-0">
-            <span className="inline-flex items-center gap-2 font-label text-label-md font-bold text-light-primary">
-              <span className="w-2 h-2 rounded-full bg-coastal-cyan shrink-0" aria-hidden="true" />
-              <span>International Kokan Festival 2026</span>
+            <span className="inline-flex items-center gap-2 font-label text-label-md font-bold tracking-wide text-white">
+              <span className="w-2 h-2 rounded-full bg-coastal-cyan ring-4 ring-coastal-cyan/25 shrink-0" aria-hidden="true" />
+              <span>
+                International Kokan Festival{" "}
+                <span className="text-coastal-cyan">2026</span>
+              </span>
             </span>
-            <span className="hidden sm:inline text-light-on-surface/25" aria-hidden="true">·</span>
-            <span className="hidden sm:inline font-body text-body-sm text-light-on-surface-variant tabular-nums">
+            <span className="hidden sm:inline text-white/35" aria-hidden="true">·</span>
+            <span className="hidden sm:inline font-label text-label-sm font-semibold text-white/90 tabular-nums">
               25–27 December 2026
             </span>
-            <span className="hidden md:inline text-light-on-surface/25" aria-hidden="true">·</span>
-            <span className="hidden md:inline font-body text-body-sm text-light-on-surface-variant truncate">
+            <span className="hidden md:inline text-white/35" aria-hidden="true">·</span>
+            <span className="hidden md:inline font-body text-body-sm text-white/80 truncate">
               Saboo Siddik College Ground, Byculla, Mumbai
             </span>
           </div>
           <a
             href="/contact"
-            className="shrink-0 inline-flex items-center gap-1 font-label text-label-sm font-bold text-light-primary hover:text-light-secondary transition-colors duration-150"
+            className="shrink-0 inline-flex items-center gap-1 rounded-full bg-coastal-cyan px-3.5 py-1 font-label text-label-sm font-bold text-[#001F2A] transition-transform duration-150 hover:scale-[1.03] active:scale-[0.98]"
           >
             <span>Enquire</span>
             <span className="material-symbols-outlined text-[15px]" aria-hidden="true">
@@ -45,44 +48,43 @@ export default function HomePage() {
               className="w-full h-full object-cover object-center"
             />
             <div
-              className="absolute inset-0 bg-gradient-to-r from-white/85 via-white/50 to-transparent"
+              className="absolute inset-0 bg-gradient-to-r from-white/92 via-white/70 to-white/10"
               aria-hidden="true"
             />
           </>
         }
         contentChildren={
           <>
-            <div className="flex items-center gap-3">
-              <span className="w-6 h-px bg-light-secondary" aria-hidden="true" />
-              <span className="font-label text-label-md uppercase tracking-wider font-semibold text-light-secondary">
-                Kokan Cultural Foundation
+            <div className="inline-flex items-center gap-2.5 self-start rounded-full bg-light-primary/10 border border-light-primary/20 px-3.5 py-1">
+              <span className="w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true" />
+              <span className="font-label text-label-sm uppercase tracking-wider font-bold text-light-primary">
+                Kokan Cultural Foundation · Flagship Edition
               </span>
             </div>
 
-            <h1 className="font-display text-display-xl-mobile sm:text-display-xl font-bold text-light-on-primary-container text-balance leading-[1.06]">
-              International Kokan Festival{" "}
-              <span className="relative inline-block text-light-primary">
-                <span className="relative z-10">2026</span>
-                <span
-                  aria-hidden="true"
-                  className="absolute left-0 right-0 bottom-1 h-2.5 bg-coastal-cyan/45 -z-0 rounded-sm"
-                />
+            <h1 className="font-display text-display-xl-mobile sm:text-display-xl font-bold text-[#06006C] text-balance leading-[1.08]">
+              <span className="relative inline">
+                <span className="relative z-10 decoration-coastal-cyan/70 underline decoration-4 underline-offset-[6px]">
+                  International Kokan Festival
+                </span>
+              </span>{" "}
+              <span className="inline-flex items-center px-3.5 py-0.5 rounded-xl bg-gradient-to-r from-[#0F124A] via-light-primary to-[#104D59] text-white shadow-[0_8px_22px_rgba(47,49,146,0.28)] align-baseline">
+                2026
               </span>
             </h1>
 
-            <p className="font-body text-body-lg sm:text-headline-sm font-normal text-light-on-surface/90 max-w-xl text-pretty leading-relaxed">
+            <p className="font-body text-body-lg sm:text-headline-sm font-medium text-light-on-surface max-w-xl text-pretty leading-relaxed">
               Celebrating our heritage, connecting our people, and creating pathways for the future
             </p>
 
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-light-on-surface">
-              <span className="inline-flex items-center gap-1.5 font-label text-label-lg font-semibold text-light-primary tabular-nums">
-                <span className="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">
+            <div className="flex flex-wrap items-center gap-3 text-light-on-surface">
+              <span className="inline-flex items-center gap-1.5 rounded-lg bg-light-primary-container/90 border border-light-primary/20 px-3 py-1.5 font-label text-label-md font-bold text-light-primary tabular-nums shadow-sm">
+                <span className="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">
                   calendar_month
                 </span>
                 <span>25–27 December 2026</span>
               </span>
-              <span className="hidden sm:inline text-light-on-surface/30" aria-hidden="true">·</span>
-              <span className="inline-flex items-center gap-1.5 font-body text-body-md font-medium text-light-on-surface">
+              <span className="inline-flex items-center gap-1.5 font-body text-body-md font-semibold text-light-on-surface">
                 <span className="material-symbols-outlined text-[18px] text-light-secondary shrink-0" aria-hidden="true">
                   location_on
                 </span>
