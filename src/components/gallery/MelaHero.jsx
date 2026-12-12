@@ -36,7 +36,7 @@ export function MelaHero() {
               id="mela-hero-heading"
               className="font-display font-semibold text-[40px] sm:text-[48px] lg:text-[56px] leading-[1.06] tracking-[-0.02em] text-white text-balance"
             >
-              Previous Kokan Mela <span className="font-body font-bold text-coastal-cyan tabular-nums tracking-tight">2020</span>
+              Kokan Mela <span className="font-body font-bold text-coastal-cyan tabular-nums tracking-tight">2020</span>
             </h1>
 
             <p className="font-body text-[16px] leading-[1.6] text-white/80 max-w-[46ch] text-pretty">

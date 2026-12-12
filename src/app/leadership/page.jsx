@@ -165,9 +165,9 @@ const LADIES_MEMBERS = [
 const ALL_LEADERS = [...PRESIDING_LEADERS, ...FOUNDATION_MEMBERS, ...LADIES_MEMBERS];
 
 const FILTER_OPTIONS = [
-  { id: "all", label: "All Leadership", count: 20 },
-  { id: "executive", label: "Foundation Team", count: 9 },
-  { id: "ladies", label: "Ladies Leadership", count: 11 },
+  // { id: "all", label: "All Leadership", count: 20 },
+  { id: "executive", label: "Trusty of Kokan Culture Foundation", count: 9 },
+  { id: "ladies", label: "Ladies Wing", count: 11 },
 ];
 
 const HERO_PILLARS = [
@@ -391,7 +391,7 @@ export default function LeadershipPage() {
           <div
             role="tablist"
             aria-label="Filter leadership teams"
-            className="w-full max-w-3xl grid grid-cols-1 sm:grid-cols-3 gap-4"
+            className="w-full max-w-3xl flex gap-4"
           >
             {FILTER_OPTIONS.map((option) => {
               const isActive = activeWing === option.id;

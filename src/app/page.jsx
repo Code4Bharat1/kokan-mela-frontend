@@ -237,8 +237,8 @@ export default function HomePage() {
                 Projected reach
               </span>
               <p className="font-body text-display-lg-mobile sm:text-display-lg font-bold text-white tabular-nums tracking-tight leading-none mt-1">
-                <CountUpRange from={40000} to={50000} />
-              </p>
+  <CountUpRange to={50000} />
+</p>
               <p className="font-body text-body-sm text-light-on-primary/75 mt-1">
                 Estimated footfall across three days
               </p>

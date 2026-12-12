@@ -153,7 +153,7 @@ export default function SponsorshipPage() {
   }
 ];
 
-const email = "partnerships@kokanculturalfoundation.org";
+// const email = "partnerships@kokanculturalfoundation.org";
   return (
     <div className="overflow-x-hidden">
       {/* PAGE HEADER */}
@@ -253,7 +253,8 @@ const email = "partnerships@kokanculturalfoundation.org";
           {/* Enquiry button */}
           <footer className="pt-4 mt-auto border-t border-light-outline-variant">
             <a
-              href={`mailto:${email}?subject=${encodeURIComponent(`Enquiry for ${pkg.subject}`)}`}
+              // href={`mailto:${email}?subject=${encodeURIComponent(`Enquiry for ${pkg.subject}`)}`}
+              href="/contact"
               aria-label={pkg.buttonText}
               className={`inline-flex w-full items-center justify-center gap-2 px-5 py-3 rounded-full font-label text-label-md transition duration-200 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ${pkg.buttonStyle}`}
             >
@@ -350,7 +351,8 @@ const email = "partnerships@kokanculturalfoundation.org";
 
             <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
               <a
-                href="mailto:partnerships@kokanculturalfoundation.org?subject=General%20Partnership%20Enquiry"
+                // href="mailto:partnerships@kokanculturalfoundation.org?subject=General%20Partnership%20Enquiry"
+                href="/contact"
                 data-component-id="button-with-icon"
                 data-component-type="button"
                 data-component-variant="with-icon"
