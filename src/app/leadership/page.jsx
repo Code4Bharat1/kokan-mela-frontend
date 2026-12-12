@@ -88,77 +88,77 @@ const LADIES_MEMBERS = [
     name: "Ajas Fatima Patankar",
     bio: "Social Activist",
     image: "/images/ladies_1_ajas_patankar.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "rubina-dharwar",
     name: "Rubina Dharwar",
     bio: "Founder & Director, Advance Career Technologies Pvt. Ltd. (ACT), Social Activist",
     image: "/images/ladies_2_rubina_dharwar.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "abeda-paloba",
     name: "Abeda Paloba",
     bio: "President – Ladies Wing, Islam Gymkhana",
     image: "/images/ladies_3_abeda_paloba.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "tasneem-kazi",
     name: "Tasneem Kazi",
     bio: "Director – Kokken Mercantile Bank",
     image: "/images/ladies_4_tasneem_kazi.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "samiya-mulla",
     name: "Samiya Mulla",
     bio: "Assistant Vice President – DCB Bank",
     image: "/images/ladies_5_samiya_mulla.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "shabnam-khan",
     name: "Captain Shabnam Sarguru Khan",
     bio: "Commercial Pilot – SpiceJet",
     image: "/images/ladies_6_shabnam_khan.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "faiza-lala",
     name: "Faiza Rizwan Lala",
     bio: "Business Development Associate, K12 Techno Services – ORCHIDS The International School",
     image: "/images/ladies_7_faiza_lala.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "tazeen-kapdi",
     name: "Tazeen Kapdi",
     bio: "IT Professional",
     image: "/images/ladies_8_tazeen_kapdi.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "rutu-koli",
     name: "Rutu Koli",
     bio: "Advocate",
     image: "/images/ladies_9_rutu_koli.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "sangeeta-kore",
     name: "Mrs. Sangeeta Kore",
     bio: "Social Activist",
     image: "/images/ladies_10_sangeeta_kore.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
   {
     id: "seema-mulla",
     name: "Seema Imran Mulla",
     bio: "Politician",
     image: "/images/ladies_11_seema_mulla.jpg",
-    wing: "Ladies Leadership Team",
+    wing: "Ladies wing",
   },
 ];
 
@@ -178,7 +178,7 @@ const HERO_PILLARS = [
   },
   {
     icon: "diversity_3",
-    title: "11 Ladies Leadership",
+    title: "11 Ladies Member",
     subtitle: "Women leaders across banking, aviation, law & civic life",
   },
   {
@@ -280,7 +280,7 @@ export default function LeadershipPage() {
             </div>
 
             <p className="font-pro-body text-base sm:text-lg text-white/85 max-w-lg text-pretty leading-[1.75] tracking-[0.01em]">
-              Meet the 9-member Executive Board and the 11-member Ladies Leadership Team guiding a
+              Meet the 9-member Executive Board and the 11-member Ladies Wing guiding a
               landmark celebration of Konkan heritage, community, and youth opportunity.
             </p>
 
@@ -515,7 +515,7 @@ export default function LeadershipPage() {
                 Ladies Wing · 11 Members
               </span>
               <h3 className="font-pro-display font-bold text-2xl sm:text-4xl leading-[1.25] tracking-normal text-light-primary">
-                Ladies Leadership Team
+                Ladies Wing
               </h3>
             </div>
 
