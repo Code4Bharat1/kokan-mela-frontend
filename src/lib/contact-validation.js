@@ -34,7 +34,7 @@ export const INQUIRY_CATEGORIES = [
 const ALLOWED_CATEGORIES = new Set(INQUIRY_CATEGORIES.map((item) => item.value));
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const PHONE_REGEX = /^[+\d\s().-]{7,20}$/;
+const PHONE_CHARS_REGEX = /^[\d\s-]+$/;
 
 /**
  * Normalizes and trims incoming contact form fields.
@@ -74,8 +74,16 @@ export function validateContactPayload(payload) {
     errors.email = "Please enter a valid email address.";
   }
 
-  if (payload.phone && !PHONE_REGEX.test(payload.phone)) {
-    errors.phone = "Please enter a valid phone or WhatsApp number.";
+  const phoneDigits = payload.phone.replace(/\D/g, "");
+  if (!payload.phone) {
+    errors.phone = "Please enter your 10-digit phone or WhatsApp number.";
+  } else if (
+    payload.phone.length > 15 ||
+    !PHONE_CHARS_REGEX.test(payload.phone) ||
+    phoneDigits.length !== 10 ||
+    /^(\d)\1+$/.test(phoneDigits)
+  ) {
+    errors.phone = "Please enter a valid 10-digit phone number (e.g. 98200 00000).";
   }
 
   if (payload.organization && payload.organization.length > 120) {

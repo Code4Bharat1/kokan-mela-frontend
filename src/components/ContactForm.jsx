@@ -330,14 +330,17 @@ export function ContactForm({ defaultTopic = "general" }) {
             htmlFor="contact-phone"
             className="block font-label text-label-md font-semibold text-light-on-surface"
           >
-            Phone / WhatsApp <span className="font-normal text-light-on-surface-variant">(Optional)</span>
+            Phone / WhatsApp <span className="text-red-600">*</span>
           </label>
           <input
             id="contact-phone"
             name="phone"
             type="tel"
+            inputMode="numeric"
+            maxLength={15}
+            required
             autoComplete="tel"
-            placeholder="+91 98200 00000"
+            placeholder="98200 00000"
             value={form.phone}
             onChange={handleChange}
             aria-invalid={Boolean(errors.phone)}
