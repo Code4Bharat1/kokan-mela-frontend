@@ -109,8 +109,7 @@ export function ArchiveGallery({ photos, onSelectPhoto }) {
               id="archive-heading"
               className="font-display font-semibold text-[40px] md:text-[54px] lg:text-[64px] leading-[1.04] tracking-[-0.02em] text-navy-blue text-balance"
             >
-              The <span className="font-body font-bold tabular-nums tracking-tight">2020</span>{" "}
-              <span className="font-semibold text-deep-teal">Collection</span>
+              Our Memories
             </h2>
           </ScrollReveal>
 

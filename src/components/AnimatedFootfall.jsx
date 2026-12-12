@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -36,7 +37,7 @@ function DigitReel({ targetIndex, active, delayMs, reducedMotion }) {
   );
 }
 
-/** Smoothly rolls the projected footfall range into place using GPU-composited reels. */
+/** Smoothly rolls the projected footfall into place using GPU-composited reels. */
 export function AnimatedFootfall() {
   const ref = useRef(null);
   const [active, setActive] = useState(false);
@@ -47,7 +48,6 @@ export function AnimatedFootfall() {
     if (!el) return;
 
     const prefersReduced =
-      typeof window !== "undefined" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (prefersReduced || typeof IntersectionObserver === "undefined") {
@@ -57,6 +57,7 @@ export function AnimatedFootfall() {
     }
 
     const rect = el.getBoundingClientRect();
+
     if (rect.top < window.innerHeight * 0.95) {
       const id = requestAnimationFrame(() => setActive(true));
       return () => cancelAnimationFrame(id);
@@ -79,25 +80,28 @@ export function AnimatedFootfall() {
   return (
     <p
       ref={ref}
-      aria-label="40,000 to 50,000"
+      aria-label="More than 50,000"
       data-design-text-token="display-lg"
       className="font-body text-display-lg-mobile md:text-display-lg font-bold tracking-tight text-light-tertiary tabular-nums leading-none whitespace-nowrap"
     >
-      <span className="sr-only">40,000–50,000</span>
+      <span className="sr-only">More than 50,000</span>
+
       <span aria-hidden="true" className="inline-flex items-baseline">
-        <DigitReel targetIndex={4} active={active} delayMs={0} reducedMotion={reducedMotion} />
+        <span className="inline-flex items-center h-[1.2em] mr-2">
+          More than
+        </span>
+
+        <DigitReel targetIndex={5} active={active} delayMs={0} reducedMotion={reducedMotion} />
+
         <DigitReel targetIndex={10} active={active} delayMs={50} reducedMotion={reducedMotion} />
+
         <span className="inline-flex items-center h-[1.2em]">,</span>
+
         <DigitReel targetIndex={10} active={active} delayMs={100} reducedMotion={reducedMotion} />
+
         <DigitReel targetIndex={10} active={active} delayMs={140} reducedMotion={reducedMotion} />
+
         <DigitReel targetIndex={10} active={active} delayMs={180} reducedMotion={reducedMotion} />
-        <span className="inline-flex items-center h-[1.2em] px-0.5">–</span>
-        <DigitReel targetIndex={5} active={active} delayMs={120} reducedMotion={reducedMotion} />
-        <DigitReel targetIndex={10} active={active} delayMs={170} reducedMotion={reducedMotion} />
-        <span className="inline-flex items-center h-[1.2em]">,</span>
-        <DigitReel targetIndex={10} active={active} delayMs={210} reducedMotion={reducedMotion} />
-        <DigitReel targetIndex={10} active={active} delayMs={250} reducedMotion={reducedMotion} />
-        <DigitReel targetIndex={10} active={active} delayMs={290} reducedMotion={reducedMotion} />
       </span>
     </p>
   );

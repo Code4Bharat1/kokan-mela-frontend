@@ -50,6 +50,54 @@ const PROGRAMMES = [
     image: "/images/mela_award_felicitation.jpg",
     alt: "Dignitary presenting the Kokan Excellence Award memento on stage",
   },
+    {
+    id: "programme-05",
+    code: "05",
+    number: "Programme 05",
+    shortTitle: "Job Fair",
+    title: "Kokan Employment & Job Fair",
+    subtitle: "Career Opportunities",
+    description:
+      "Creating a bridge between job seekers and employers by bringing companies, recruiters, and industry professionals together to connect talent with meaningful employment opportunities.",
+    image: "/images/jobfair.png",
+    alt: "Employers and job seekers connecting at the Kokan Employment and Job Fair",
+  },
+  {
+    id: "programme-06",
+    code: "06",
+    number: "Programme 06",
+    shortTitle: "Doctor Meet",
+    title: "Kokan Doctors Meet",
+    subtitle: "Healthcare & Professional Networking",
+    description:
+      "Bringing together doctors, medical practitioners, and healthcare professionals from the Konkani community to exchange knowledge, build professional relationships, and explore opportunities to improve community healthcare.",
+    image: "/images/doctormeet.png",
+    alt: "Doctors and healthcare professionals gathering at the Kokan Doctors Meet",
+  },
+  {
+    id: "programme-07",
+    code: "07",
+    number: "Programme 07",
+    shortTitle: "Lawyer Meet",
+    title: "Kokan Lawyers Meet",
+    subtitle: "Legal Networking & Guidance",
+    description:
+      "Connecting advocates, legal experts, and law professionals from the Konkani community to share expertise, strengthen professional networks, encourage young legal talent, and promote greater awareness of legal rights.",
+    image: "/images/lawyermeet.png",
+    alt: "Advocates and legal professionals participating in the Kokan Lawyers Meet",
+  },
+  {
+    id: "programme-08",
+    code: "08",
+    number: "Programme 08",
+    shortTitle: "CA Meet",
+    title: "Kokan Chartered Accountants Meet",
+    subtitle: "Finance, Business & Professional Growth",
+    description:
+      "Uniting chartered accountants, finance professionals, and business advisors from the Konkani community to exchange industry insights, build meaningful connections, mentor aspiring professionals, and explore business and career opportunities.",
+    image: "/images/cameet.png",
+    alt: "Chartered accountants and finance professionals networking at the Kokan CA Meet",
+  },
 ];
 
 const SUPPORT_REASONS = [

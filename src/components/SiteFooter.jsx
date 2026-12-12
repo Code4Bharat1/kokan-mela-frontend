@@ -99,17 +99,18 @@ export function SiteFooter() {
                   mail
                 </span>
                 <a
-                  href="mailto:partnerships@kokanculturalfoundation.org"
+                  href="mailto:Kokanculturalfoundation@gmail.com"
                   className="hover:text-white transition-colors duration-150 break-all"
                 >
-                  partnerships@kokanculturalfoundation.org
+                  Kokanculturalfoundation@gmail.com
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
                 <span className="material-symbols-outlined text-[18px] text-white/55 shrink-0" aria-hidden="true">
                   call
                 </span>
-                <span className="tabular-nums">+91 22 0000 0000</span>
+                <span className="tabular-nums">+91 9867666325</span>
+                <span className="tabular-nums">+91 9820148386</span>
               </p>
             </div>
 

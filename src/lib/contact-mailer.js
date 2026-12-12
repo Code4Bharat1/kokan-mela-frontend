@@ -123,7 +123,7 @@ export async function sendContactEmail(record) {
   const adminEmail =
     process.env.ADMIN_EMAIL ||
     process.env.CONTACT_TO_EMAIL ||
-    "partnerships@kokanculturalfoundation.org";
+    "Kokanculturalfoundation@gmail.com";
   const { text, html } = buildAdminEmail(record);
 
   const info = await transporter.sendMail({
