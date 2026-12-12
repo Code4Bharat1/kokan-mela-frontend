@@ -105,61 +105,9 @@ function buildAdminEmail(record) {
   return { text, html };
 }
 
-function buildAutoReplyEmail(record) {
-  const safeName = escapeHtml(record.name);
-  const safeRef = escapeHtml(record.referenceId);
-  const safeTopic = escapeHtml(record.inquiryLabel);
-  const safeSubject = escapeHtml(record.subject);
-
-  const text = [
-    `Dear ${record.name},`,
-    "",
-    "Thank you for contacting the Kokan Cultural Foundation regarding the International Kokan Festival 2026.",
-    `We have received your enquiry (${record.referenceId}) under "${record.inquiryLabel}".`,
-    `Subject: ${record.subject}`,
-    "",
-    "Our festival desk will review your message and respond within 1-2 business days.",
-    "",
-    "Warm regards,",
-    "Kokan Cultural Foundation",
-    "Saboo Siddik College Ground, Byculla, Mumbai",
-  ].join("\n");
-
-  const html = `
-    <div style="font-family: Arial, sans-serif; color: #1b1b21; max-width: 600px; margin: 0 auto; border: 1px solid #e3e1f0; border-radius: 12px; overflow: hidden;">
-      <div style="background: #2f3192; color: #ffffff; padding: 20px 24px;">
-        <p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #5ec2eb;">
-          Kokan Cultural Foundation
-        </p>
-        <h1 style="margin: 6px 0 0; font-size: 20px; font-weight: 700;">
-          We Received Your Enquiry
-        </h1>
-      </div>
-      <div style="padding: 24px; background: #ffffff; font-size: 14px; line-height: 1.6;">
-        <p style="margin-top: 0;">Dear ${safeName},</p>
-        <p>
-          Thank you for writing to the <strong>International Kokan Festival 2026</strong> desk.
-          Your message has been logged under <strong>${safeTopic}</strong>.
-        </p>
-        <p style="padding: 12px 16px; background: #f5f2fa; border-radius: 8px;">
-          <strong>Reference ID:</strong> ${safeRef}<br />
-          <strong>Subject:</strong> ${safeSubject}
-        </p>
-        <p>Our team will review your enquiry and get back to you within 1–2 business days.</p>
-        <p style="margin-bottom: 0; color: #47464d;">
-          Warm regards,<br />
-          <strong>Kokan Cultural Foundation</strong><br />
-          Saboo Siddik College Ground, Byculla, Mumbai
-        </p>
-      </div>
-    </div>
-  `;
-
-  return { text, html };
-}
-
 /**
- * Sends the contact enquiry notification email via Nodemailer.
+ * Sends the contact enquiry notification email directly to the admin inbox via Nodemailer.
+ * Never emails the visitor/submitter directly.
  * If SMTP environment variables are not configured, logs a notice and returns { sent: false, skipped: true }.
  */
 export async function sendContactEmail(record) {
@@ -172,28 +120,20 @@ export async function sendContactEmail(record) {
 
   const transporter = getTransporter();
   const fromEmail = process.env.CONTACT_FROM_EMAIL || process.env.SMTP_USER;
-  const toEmail = process.env.CONTACT_TO_EMAIL || "partnerships@kokanculturalfoundation.org";
+  const adminEmail =
+    process.env.ADMIN_EMAIL ||
+    process.env.CONTACT_TO_EMAIL ||
+    "partnerships@kokanculturalfoundation.org";
   const { text, html } = buildAdminEmail(record);
 
   const info = await transporter.sendMail({
     from: `"Kokan Cultural Foundation Website" <${fromEmail}>`,
-    to: toEmail,
+    to: adminEmail,
     replyTo: `"${record.name}" <${record.email}>`,
     subject: `[${record.referenceId}] ${record.inquiryLabel}: ${record.subject}`,
     text,
     html,
   });
-
-  if (process.env.CONTACT_SEND_AUTOREPLY === "true") {
-    const autoReply = buildAutoReplyEmail(record);
-    await transporter.sendMail({
-      from: `"Kokan Cultural Foundation" <${fromEmail}>`,
-      to: record.email,
-      subject: `Enquiry Received (${record.referenceId}) — International Kokan Festival 2026`,
-      text: autoReply.text,
-      html: autoReply.html,
-    });
-  }
 
   return {
     sent: true,
